@@ -1,0 +1,113 @@
+{
+  "blocking_issues": [],
+  "fixture_count": 5,
+  "fixtures": [
+    "test_device_001",
+    "test_device_002_material_known",
+    "test_device_003_process_boundary",
+    "test_device_004_material_conflict",
+    "test_device_005_bad_source_exclusion"
+  ],
+  "limitations": [
+    "Fixture suite validates fixture packet quality and regression intent only.",
+    "Only test_device_001 is treated as the current full end-to-end fixture.",
+    "Additional fixtures are not run through the pipeline yet.",
+    "Suite execution does not create or repair knowledge objects."
+  ],
+  "passed": true,
+  "per_fixture_results": [
+    {
+      "blocking_issues": [],
+      "details": {
+        "fixture_id": "test_device_001",
+        "intent": "current_full_fixture",
+        "structure_passed": true
+      },
+      "fixture_id": "test_device_001",
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "details": {
+        "fixture_id": "test_device_002_material_known",
+        "intent": "material_known",
+        "mentions_known_material_support": true,
+        "protects_process_boundary": true,
+        "protects_unsupported_material": true,
+        "structure_passed": true
+      },
+      "fixture_id": "test_device_002_material_known",
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "details": {
+        "expected_does_not_require_selected_output": true,
+        "fixture_id": "test_device_003_process_boundary",
+        "intent": "process_boundary",
+        "negative_protects_process_boundary": true,
+        "source_has_explicit_process_wording": true,
+        "structure_passed": true
+      },
+      "fixture_id": "test_device_003_process_boundary",
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "details": {
+        "fixture_id": "test_device_004_material_conflict",
+        "intent": "material_conflict",
+        "mentions_preserving_conflict": true,
+        "negative_protects_conflict": true,
+        "source_file_count": 3,
+        "sources_have_conflicting_material_words": true,
+        "structure_passed": true
+      },
+      "fixture_id": "test_device_004_material_conflict",
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "details": {
+        "fixture_id": "test_device_005_bad_source_exclusion",
+        "intent": "bad_source_exclusion",
+        "mentions_wrong_target_or_exclusion": true,
+        "negative_blocks_excluded_source_evidence": true,
+        "negative_blocks_off_target_claim_or_bom": true,
+        "structure_passed": true
+      },
+      "fixture_id": "test_device_005_bad_source_exclusion",
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    }
+  ],
+  "policy_status": {
+    "passed": true,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "status": "passed",
+  "test_device_001_closure_status": {
+    "blocking_issue_count": 0,
+    "check_count": 6,
+    "passed": true,
+    "status": "passed",
+    "warnings": []
+  },
+  "validation_status": {
+    "passed": true,
+    "rule_count": 12,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "warnings": []
+}

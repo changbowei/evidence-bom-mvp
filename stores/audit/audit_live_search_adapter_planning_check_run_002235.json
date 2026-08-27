@@ -1,0 +1,25 @@
+{
+  "audited_object": "live_search_adapter_planning_report",
+  "audited_object_type": "Live Search Adapter Planning Report",
+  "component": "live_search_adapter_planning_check",
+  "event": "live_search_adapter_planning_check_run",
+  "object_id": "audit_live_search_adapter_planning_check_run_002235",
+  "object_type": "Audit Event",
+  "ordering_information": 2235,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Disabled-by-default live search adapter planning boundaries were checked without enabling live search.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "planning_stage": "disabled_by_default_live_search_adapter",
+    "reports": [
+      "views/live_search_adapter_planning_report.json",
+      "views/live_search_adapter_planning_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "live_search_adapter_planning_check"
+}

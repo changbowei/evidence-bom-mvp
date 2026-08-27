@@ -1,0 +1,54 @@
+{
+  "audited_object": "claim_test_device_002_housing_exists",
+  "audited_object_type": "Claim",
+  "component": "claim_creator",
+  "event": "claim_status_changed",
+  "object_id": "audit_claim_test_device_002_housing_exists_claim_status_changed_000051",
+  "object_type": "Audit Event",
+  "ordering_information": 51,
+  "prior_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_002_housing_exists",
+    "claim_statement": "The test device includes a housing.",
+    "claim_type": "item_existence",
+    "claim_value": "housing",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_002_housing_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_test_device_002_housing_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "test_device_002_material_known"
+  },
+  "reason": "Controlled fixture Evidence directly supports the Claim.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_002_housing_exists",
+    "claim_statement": "The test device includes a housing.",
+    "claim_type": "item_existence",
+    "claim_value": "housing",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_002_housing_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "qualified",
+    "supporting_evidence": [
+      "evidence_test_device_002_housing_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "test_device_002_material_known"
+  },
+  "status": "recorded",
+  "trigger": "claim_creator"
+}

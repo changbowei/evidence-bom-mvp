@@ -1,0 +1,32 @@
+{
+  "audited_object": "evidence_test_device_004_cover_exists",
+  "audited_object_type": "Evidence",
+  "component": "evidence_creator",
+  "event": "evidence_created",
+  "object_id": "audit_evidence_test_device_004_cover_exists_evidence_created_000107",
+  "object_type": "Audit Event",
+  "ordering_information": 107,
+  "prior_state": {
+    "object_id": "evidence_test_device_004_cover_exists",
+    "status": "not_created"
+  },
+  "reason": "Evidence object created from extracted artifact.",
+  "resulting_state": {
+    "applicability_context": "unknown",
+    "content": "The test device includes a cover.",
+    "directness": "direct",
+    "evidence_identity": "evidence_test_device_004_cover_exists",
+    "extracted_artifact_id": "artifact_source_test_device_004_material_a_000004",
+    "modality": "text",
+    "object_id": "evidence_test_device_004_cover_exists",
+    "object_type": "Evidence",
+    "quality": "clear",
+    "source_id": "source_test_device_004_material_a",
+    "source_location": "source_a.txt lines 1-1",
+    "source_reference": "sources/source_test_device_004_material_a.txt",
+    "status": "candidate",
+    "supported_claims": []
+  },
+  "status": "recorded",
+  "trigger": "evidence_creator"
+}

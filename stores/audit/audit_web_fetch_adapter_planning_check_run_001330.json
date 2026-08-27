@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_fetch_adapter_planning_report",
+  "audited_object_type": "Web Fetch Adapter Planning Report",
+  "component": "web_fetch_adapter_planning_check",
+  "event": "web_fetch_adapter_planning_check_run",
+  "object_id": "audit_web_fetch_adapter_planning_check_run_001330",
+  "object_type": "Audit Event",
+  "ordering_information": 1330,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Disabled-by-default web fetch adapter planning boundaries were checked without enabling network runtime.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "planning_stage": "disabled_by_default_web_fetch_adapter",
+    "reports": [
+      "views/web_fetch_adapter_planning_report.json",
+      "views/web_fetch_adapter_planning_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_fetch_adapter_planning_check"
+}

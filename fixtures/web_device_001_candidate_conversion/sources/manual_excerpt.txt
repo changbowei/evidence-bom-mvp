@@ -1,0 +1,2 @@
+This fixture uses ../saved_webpage.txt as operator-supplied local cached web content.
+The content is not fetched and is not official complete BOM data.

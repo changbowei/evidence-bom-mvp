@@ -1,0 +1,750 @@
+{
+  "audit_violation_count": 0,
+  "baseline_checks": {
+    "live_search_adapter": true,
+    "mock_search_release": true,
+    "search_demo_closure": true,
+    "web_fetch_adapter": true,
+    "web_v0_2_release": true
+  },
+  "blocking_issues": [],
+  "bom_claim_support_boundary_passed": true,
+  "direct_evidence_to_bom_violation_count": 0,
+  "isolated_operator_demo_passed": true,
+  "limitations": [
+    "This release certifies deterministic local mock-search workflow behavior only.",
+    "Live search, live URL fetch, external providers, and background research remain disabled.",
+    "Generated views are projections and are not sources of truth."
+  ],
+  "live_fetch_enabled": false,
+  "live_search_enabled": false,
+  "material_boundary_passed": true,
+  "network_access_allowed": false,
+  "next_recommended_step": "Codex Step 58B - Real Live Search Enablement Risk Review",
+  "operator_confirmation_boundary_passed": true,
+  "passed": true,
+  "policy_violation_count": 0,
+  "process_boundary_passed": true,
+  "process_boundary_violation_count": 0,
+  "provider_clients_enabled": false,
+  "release_candidate": "operator-web-research-v0.3",
+  "release_check_groups": {
+    "bom_support": {
+      "blocking_issues": [],
+      "checks": {
+        "generated_view_is_projection": true,
+        "no_direct_evidence_support": true,
+        "no_evidence_candidate_support": true,
+        "supporting_claim_ids_only": true
+      },
+      "direct_evidence_to_bom_violation_count": 0,
+      "evidence_candidate_to_bom_violation_count": 0,
+      "passed": true,
+      "status": "passed"
+    },
+    "cleanliness": {
+      "affected_paths": [],
+      "blocking_issues": [],
+      "checks": {
+        "no_persistent_operator_demo_objects": true
+      },
+      "passed": true,
+      "status": "passed",
+      "violation_count": 0
+    },
+    "confirmations": {
+      "blocking_issues": [],
+      "checks": {
+        "all_blocked_actions_present": true,
+        "all_unconfirmed_actions_blocked": true,
+        "blocked_stage_count": true,
+        "no_one_shot_operator_path": true
+      },
+      "passed": true,
+      "status": "passed"
+    },
+    "fresh_closure": {
+      "blocking_issues": [],
+      "checks": {
+        "fresh_demo_has_no_blockers": true,
+        "fresh_demo_material_abs": true,
+        "fresh_demo_one_bom_item": true,
+        "fresh_demo_runtime_disabled": true,
+        "fresh_isolated_demo": true
+      },
+      "passed": true,
+      "report": {
+        "blocked_action_checks": {
+          "bom_integration_application": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "bom_integration_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "cache": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "candidate_conversion": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_candidate_generation": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_qualification_application": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_qualification_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "evidence_candidate_extraction": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "review_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "review_packet": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "source_qualification": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "source_registration": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          }
+        },
+        "blocking_issues": [],
+        "cache_artifact_count": 1,
+        "claim_candidate_count": 3,
+        "converted_claim_count": 3,
+        "converted_claims_initially_unqualified": true,
+        "converted_evidence_count": 3,
+        "created_bom_item_count": 1,
+        "demo_id": "operator_search_to_bom_demo_001",
+        "direct_evidence_to_bom_violation_count": 0,
+        "evidence_candidate_count": 3,
+        "generated_view_checks": {
+          "blocking_issues": [],
+          "passed": true,
+          "required_values": [
+            "item_web_search_operator_demo_housing",
+            "housing",
+            "material_known",
+            "ABS",
+            "claim_web_operator_demo_housing_material_abs",
+            "evidence_web_operator_demo_housing_material_abs",
+            "claim_web_operator_demo_housing_exists"
+          ],
+          "view_path": "views/evidence_bom_view.md"
+        },
+        "isolated_workspace_used": true,
+        "limitations": [
+          "The demo uses local mock search metadata and local cached content only.",
+          "Generated views are projections and are not truth stores."
+        ],
+        "live_fetch_performed": false,
+        "live_search_performed": false,
+        "material_name": "ABS",
+        "material_status": "material_known",
+        "network_access_performed": false,
+        "next_recommended_step": "Run the operator workflow release check before any real-search enablement decision.",
+        "operator_confirmation_checks": {
+          "blocked_stage_count": 12,
+          "blocking_issues": [],
+          "checks": {
+            "bom_integration_application": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "bom_integration_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "cache": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "candidate_conversion": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_candidate_generation": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_qualification_application": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_qualification_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "evidence_candidate_extraction": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "review_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "review_packet": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "source_qualification": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "source_registration": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            }
+          },
+          "passed": true
+        },
+        "passed": true,
+        "process_boundary_checks": {
+          "blocking_issues": [],
+          "passed": true
+        },
+        "process_boundary_preserved": true,
+        "qualified_claim_count": 3,
+        "registered_source_count": 1,
+        "review_decision_count": 1,
+        "review_packet_count": 1,
+        "search_result_candidate_count": 2,
+        "selected_candidate_id": "web_source_candidate_packet_operator_demo_001_candidate_001",
+        "stage_results": {
+          "bom_integration": {
+            "count": 1,
+            "detail": "one Claim-supported BOM Item integrated",
+            "passed": true
+          },
+          "cache": {
+            "count": 1,
+            "detail": "operator-supplied local content cached with provenance",
+            "passed": true
+          },
+          "candidate_conversion": {
+            "count": 3,
+            "detail": "formal candidate Evidence and unqualified Claims created",
+            "passed": true
+          },
+          "claim_candidates": {
+            "count": 3,
+            "detail": "deterministic candidate mapping completed",
+            "passed": true
+          },
+          "claim_qualification": {
+            "count": 3,
+            "detail": "converted Claims qualified separately",
+            "passed": true
+          },
+          "evidence_candidates": {
+            "count": 3,
+            "detail": "verbatim location-preserving candidates extracted",
+            "passed": true
+          },
+          "generated_view": {
+            "count": 1,
+            "detail": "Evidence BOM view regenerated from object stores",
+            "passed": true
+          },
+          "mock_search": {
+            "count": 2,
+            "detail": "candidate-only local search payload validated",
+            "passed": true
+          },
+          "review_decision": {
+            "count": 1,
+            "detail": "all candidates explicitly accepted for conversion",
+            "passed": true
+          },
+          "review_packet": {
+            "count": 1,
+            "detail": "pending structured Review Packet created",
+            "passed": true
+          },
+          "source_qualification": {
+            "count": 1,
+            "detail": "cached Source explicitly qualified",
+            "passed": true
+          },
+          "source_registration": {
+            "count": 1,
+            "detail": "one explicitly selected candidate registered",
+            "passed": true
+          }
+        },
+        "stage_verification": {
+          "blocking_issues": [],
+          "passed": true
+        },
+        "status": "passed",
+        "traceability_checks": {
+          "blocking_issues": [],
+          "checks": {
+            "bom_to_qualified_claim": true,
+            "candidate_to_search_result": true,
+            "claim_to_formal_evidence": true,
+            "evidence_to_source": true,
+            "material_chain": true,
+            "source_to_cache": true,
+            "source_to_candidate": true
+          },
+          "passed": true
+        },
+        "warnings": []
+      },
+      "status": "passed"
+    },
+    "live_fetch": {
+      "blocking_issues": [],
+      "checks": {
+        "adapter_disabled": true,
+        "default_mode_disabled": true,
+        "live_fetch_disabled": true,
+        "mock_file_only": true,
+        "network_disabled": true
+      },
+      "live_fetch_enabled": false,
+      "network_access_allowed": false,
+      "passed": true,
+      "status": "passed"
+    },
+    "live_search": {
+      "blocking_issues": [],
+      "checks": {
+        "default_mode_disabled": true,
+        "live_mode_disabled": true,
+        "live_search_disabled": true,
+        "network_disabled": true,
+        "provider_clients_disabled": true
+      },
+      "live_mode_allowed": false,
+      "live_search_enabled": false,
+      "network_access_allowed": false,
+      "passed": true,
+      "provider_clients_enabled": false,
+      "status": "passed"
+    },
+    "material": {
+      "blocking_issues": [],
+      "checks": {
+        "formal_material_evidence": true,
+        "material_claim_qualified": true,
+        "material_composition_unknown": true,
+        "material_grade_unknown": true,
+        "material_known_abs": true,
+        "material_traceability": true,
+        "no_silent_conflict_suppression": true,
+        "no_unsupported_unknown_closure": true
+      },
+      "passed": true,
+      "status": "passed"
+    },
+    "network": {
+      "affected_patterns": [],
+      "blocking_issues": [],
+      "checks": {
+        "no_network_runtime_patterns": true
+      },
+      "passed": true,
+      "status": "passed"
+    },
+    "process": {
+      "affected_paths": [],
+      "blocking_issues": [],
+      "checks": {
+        "no_forbidden_process_fields": true,
+        "process_claim_excluded": true,
+        "process_claim_not_bom_eligible": true,
+        "process_claim_not_integrated": true,
+        "step57_process_boundary": true
+      },
+      "passed": true,
+      "status": "passed"
+    },
+    "step57": {
+      "blocking_issues": [],
+      "checks": {
+        "all_stages_passed": true,
+        "all_stages_present": true,
+        "blocking_issues_empty": true,
+        "claim_candidates": true,
+        "converted_claims": true,
+        "converted_evidence": true,
+        "evidence_candidates": true,
+        "generated_view_passed": true,
+        "isolated_workspace": true,
+        "material_abs": true,
+        "no_direct_evidence_to_bom": true,
+        "one_bom_item": true,
+        "one_cache_artifact": true,
+        "one_registered_source": true,
+        "one_review_decision": true,
+        "one_review_packet": true,
+        "process_boundary_passed": true,
+        "qualified_claims": true,
+        "report_exists": true,
+        "root_stores_unchanged": true,
+        "runtime_disabled": true,
+        "search_candidates": true,
+        "status_passed": true,
+        "traceability_passed": true
+      },
+      "passed": true,
+      "report": {
+        "baseline_checks": {
+          "blocking_issues": [],
+          "checks": {
+            "acceptance_profile": true,
+            "audit_replay": true,
+            "fast_profile": true,
+            "live_fetch_disabled": true,
+            "live_search_adapter": true,
+            "live_search_disabled": true,
+            "mock_search_release": true,
+            "policy_validator": true,
+            "search_demo_closure": true,
+            "validation_runner": true,
+            "web_fetch_adapter": true,
+            "web_profile": true,
+            "web_v0_2_release": true
+          },
+          "passed": true
+        },
+        "blocked_action_checks": {
+          "bom_integration_application": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "bom_integration_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "cache": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "candidate_conversion": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_candidate_generation": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_qualification_application": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "claim_qualification_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "evidence_candidate_extraction": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "review_decision": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "review_packet": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "source_qualification": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          },
+          "source_registration": {
+            "mutation_count": 0,
+            "passed": true,
+            "status": "blocked"
+          }
+        },
+        "blocking_issues": [],
+        "cache_artifact_count": 1,
+        "claim_candidate_count": 3,
+        "converted_claim_count": 3,
+        "converted_claims_initially_unqualified": true,
+        "converted_evidence_count": 3,
+        "created_bom_item_count": 1,
+        "demo_id": "operator_search_to_bom_demo_001",
+        "direct_evidence_to_bom_violation_count": 0,
+        "evidence_candidate_count": 3,
+        "generated_view_checks": {
+          "blocking_issues": [],
+          "passed": true,
+          "required_values": [
+            "item_web_search_operator_demo_housing",
+            "housing",
+            "material_known",
+            "ABS",
+            "claim_web_operator_demo_housing_material_abs",
+            "evidence_web_operator_demo_housing_material_abs",
+            "claim_web_operator_demo_housing_exists"
+          ],
+          "view_path": "views/evidence_bom_view.md"
+        },
+        "isolated_workspace_used": true,
+        "limitations": [
+          "The demo uses local mock search metadata and local cached content only.",
+          "Generated views are projections and are not truth stores."
+        ],
+        "live_fetch_performed": false,
+        "live_search_performed": false,
+        "material_name": "ABS",
+        "material_status": "material_known",
+        "network_access_performed": false,
+        "next_recommended_step": "Run the operator workflow release check before any real-search enablement decision.",
+        "operator_confirmation_checks": {
+          "blocked_stage_count": 12,
+          "blocking_issues": [],
+          "checks": {
+            "bom_integration_application": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "bom_integration_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "cache": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "candidate_conversion": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_candidate_generation": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_qualification_application": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "claim_qualification_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "evidence_candidate_extraction": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "review_decision": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "review_packet": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "source_qualification": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            },
+            "source_registration": {
+              "mutation_count": 0,
+              "passed": true,
+              "status": "blocked"
+            }
+          },
+          "passed": true
+        },
+        "passed": true,
+        "process_boundary_checks": {
+          "blocking_issues": [],
+          "passed": true
+        },
+        "process_boundary_preserved": true,
+        "qualified_claim_count": 3,
+        "registered_source_count": 1,
+        "review_decision_count": 1,
+        "review_packet_count": 1,
+        "root_store_mutation_check": {
+          "passed": true,
+          "stores_checked": [
+            "source",
+            "evidence",
+            "claim",
+            "bom",
+            "review",
+            "lifecycle"
+          ]
+        },
+        "search_result_candidate_count": 2,
+        "selected_candidate_id": "web_source_candidate_packet_operator_demo_001_candidate_001",
+        "stage_results": {
+          "bom_integration": {
+            "count": 1,
+            "detail": "one Claim-supported BOM Item integrated",
+            "passed": true
+          },
+          "cache": {
+            "count": 1,
+            "detail": "operator-supplied local content cached with provenance",
+            "passed": true
+          },
+          "candidate_conversion": {
+            "count": 3,
+            "detail": "formal candidate Evidence and unqualified Claims created",
+            "passed": true
+          },
+          "claim_candidates": {
+            "count": 3,
+            "detail": "deterministic candidate mapping completed",
+            "passed": true
+          },
+          "claim_qualification": {
+            "count": 3,
+            "detail": "converted Claims qualified separately",
+            "passed": true
+          },
+          "evidence_candidates": {
+            "count": 3,
+            "detail": "verbatim location-preserving candidates extracted",
+            "passed": true
+          },
+          "generated_view": {
+            "count": 1,
+            "detail": "Evidence BOM view regenerated from object stores",
+            "passed": true
+          },
+          "mock_search": {
+            "count": 2,
+            "detail": "candidate-only local search payload validated",
+            "passed": true
+          },
+          "review_decision": {
+            "count": 1,
+            "detail": "all candidates explicitly accepted for conversion",
+            "passed": true
+          },
+          "review_packet": {
+            "count": 1,
+            "detail": "pending structured Review Packet created",
+            "passed": true
+          },
+          "source_qualification": {
+            "count": 1,
+            "detail": "cached Source explicitly qualified",
+            "passed": true
+          },
+          "source_registration": {
+            "count": 1,
+            "detail": "one explicitly selected candidate registered",
+            "passed": true
+          }
+        },
+        "stage_verification": {
+          "blocking_issues": [],
+          "passed": true
+        },
+        "status": "passed",
+        "traceability_checks": {
+          "blocking_issues": [],
+          "checks": {
+            "bom_to_qualified_claim": true,
+            "candidate_to_search_result": true,
+            "claim_to_formal_evidence": true,
+            "evidence_to_source": true,
+            "material_chain": true,
+            "source_to_cache": true,
+            "source_to_candidate": true
+          },
+          "passed": true
+        },
+        "warnings": []
+      },
+      "status": "passed",
+      "step57_closure_status": "passed"
+    },
+    "traceability": {
+      "blocking_issues": [],
+      "checks": {
+        "all_traceability_links_passed": true,
+        "generated_view_not_truth": true,
+        "source_evidence_claim_bom_separated": true,
+        "traceability_group_passed": true
+      },
+      "passed": true,
+      "status": "passed"
+    }
+  },
+  "release_recommendation": "ready_to_tag_operator_web_research_v0.3",
+  "root_demo_object_violation_count": 0,
+  "root_store_cleanliness_passed": true,
+  "runtime_profile_checks": {
+    "acceptance": true,
+    "fast": true,
+    "web": true
+  },
+  "status": "passed",
+  "step57_closure_status": "passed",
+  "traceability_boundary_passed": true,
+  "validation_violation_count": 0,
+  "warnings": []
+}

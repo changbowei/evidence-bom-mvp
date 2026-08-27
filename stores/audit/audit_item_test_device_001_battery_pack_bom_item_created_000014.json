@@ -1,0 +1,65 @@
+{
+  "audited_object": "item_test_device_001_battery_pack",
+  "audited_object_type": "BOM Item",
+  "component": "bom_integrator",
+  "event": "bom_item_created",
+  "object_id": "audit_item_test_device_001_battery_pack_bom_item_created_000014",
+  "object_type": "Audit Event",
+  "ordering_information": 14,
+  "prior_state": {
+    "object_id": "item_test_device_001_battery_pack",
+    "status": "not_created"
+  },
+  "reason": "BOM Item created from supporting Claims.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "audit_references": [],
+    "bom_item_identity": "item_test_device_001_battery_pack",
+    "candidate_lifecycle": [],
+    "conflict_links": [],
+    "derivation_mode": "claim_integrated",
+    "gap_links": [],
+    "human_review_decisions": [],
+    "item_name": "battery pack",
+    "item_role": "core_component",
+    "material_field_group": {
+      "coating_surface_finish": {
+        "status": "unknown",
+        "unknown_reason": "not found"
+      },
+      "material_category": {
+        "status": "unknown",
+        "unknown_reason": "not found"
+      },
+      "material_composition": {
+        "status": "unknown",
+        "unknown_reason": "not found"
+      },
+      "material_grade": {
+        "status": "unknown",
+        "unknown_reason": "not found"
+      },
+      "material_name": {
+        "status": "unknown",
+        "unknown_reason": "not found"
+      }
+    },
+    "material_unknown": {
+      "status": "open unknown",
+      "unknown_reason": "not found",
+      "unknown_target": "material field group"
+    },
+    "object_id": "item_test_device_001_battery_pack",
+    "object_type": "BOM Item",
+    "parent_item": null,
+    "quantity": null,
+    "status": "candidate",
+    "structural_type": "Component",
+    "supporting_claims": [
+      "claim_test_device_001_battery_pack_exists"
+    ],
+    "unknown_values": []
+  },
+  "status": "recorded",
+  "trigger": "bom_integrator"
+}

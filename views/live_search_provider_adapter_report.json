@@ -1,0 +1,38 @@
+{
+  "blocking_issues": [],
+  "bom_created_count": 0,
+  "candidate_only_output_required": true,
+  "claim_created_count": 0,
+  "confirmed_execution_result": {
+    "allowed": false,
+    "blocking_issues": [],
+    "bom_created_count": 0,
+    "claim_created_count": 0,
+    "conflict_created_count": 0,
+    "evidence_created_count": 0,
+    "explicit_confirmation_received": true,
+    "live_search_enabled": false,
+    "network_access_allowed": false,
+    "network_access_performed": false,
+    "passed": true,
+    "provider_clients_enabled": false,
+    "provider_execution_allowed": false,
+    "reason": "real provider execution not implemented in this step",
+    "review_created_count": 0,
+    "search_result_candidate_count": 0,
+    "source_created_count": 0,
+    "status": "blocked",
+    "unknown_gap_created_count": 0
+  },
+  "evidence_created_count": 0,
+  "limitations": [
+    "Real provider transport is intentionally absent."
+  ],
+  "live_search_enabled": false,
+  "network_access_allowed": false,
+  "passed": true,
+  "provider_clients_enabled": false,
+  "provider_execution_allowed": false,
+  "source_created_count": 0,
+  "status": "passed"
+}

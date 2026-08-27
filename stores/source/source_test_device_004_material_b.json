@@ -1,0 +1,15 @@
+{
+  "applicability": "unknown",
+  "file_reference": "sources/source_test_device_004_material_b.txt",
+  "object_id": "source_test_device_004_material_b",
+  "object_type": "Source",
+  "original_file_reference": "fixtures/test_device_004_material_conflict/sources/source_b.txt",
+  "qualification_reason": "Controlled fixture Source is in scope for test_device_004_material_conflict.",
+  "source_context": "source_b.txt",
+  "source_identity": "source_test_device_004_material_b",
+  "source_origin": "fixture",
+  "source_quality_note": "Controlled fixture Source B states cover material as polycarbonate.",
+  "source_type": "manual",
+  "status": "qualified",
+  "target_device_context": "test device"
+}

@@ -1,0 +1,212 @@
+{
+  "baseline_checks": [
+    {
+      "check_name": "mvp_release_check",
+      "message": "Baseline report passed.",
+      "passed": true,
+      "path": "views/mvp_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "multi_fixture_e2e_suite",
+      "message": "Baseline report passed.",
+      "passed": true,
+      "path": "views/multi_fixture_e2e_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mvp_toolkit_run_checks",
+      "message": "Baseline report passed.",
+      "passed": true,
+      "path": "views/mvp_status_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "policy_validator",
+      "message": "Policy validator passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "message": "Validation runner passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "blocking_issues": [],
+  "boundary_checks": [
+    {
+      "check_name": "web_search_results_not_evidence",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_candidate_not_source",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_direct_web_to_bom",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_direct_evidence_to_bom",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_process_boundary_crossing",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "ai_candidate_only",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "views_not_truth",
+      "message": "Required boundary language is present.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_search_as_evidence",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_candidate_as_source",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "direct_web_allowed",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_to_bom_allowed",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "views_truth_claim",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "process_boundary_allowed",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "ai_direct_bom",
+      "message": "Disallowed boundary language is absent.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "The planning check does not enable live web research.",
+    "Web candidates must later pass Source registration, qualification, validation, review, and audit.",
+    "Expected fixture readiness remains ready_with_limitations."
+  ],
+  "next_recommended_step": "Codex Step 32 - Web Evidence Candidate Extraction",
+  "passed": true,
+  "planning_stage": "web_assisted_v0_2",
+  "provider_checks": [
+    {
+      "check_name": "real_provider_disabled",
+      "message": "Real provider integration remains disabled.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "required_docs": [
+    {
+      "check_name": "doc:docs/web_assisted_v0_2_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_assisted_v0_2_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_source_candidate_model.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_source_candidate_model.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_research_boundaries.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_research_boundaries.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_assisted_workflow.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_assisted_workflow.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_v0_2_step_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_v0_2_step_plan.md",
+      "status": "passed"
+    }
+  ],
+  "runtime_checks": [
+    {
+      "check_name": "no_live_web_runtime",
+      "message": "No live web runtime markers were found.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_disallowed_web_knowledge_objects",
+      "message": "No disallowed web-id knowledge objects were created.",
+      "passed": true,
+      "path": "stores",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

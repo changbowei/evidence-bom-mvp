@@ -1,0 +1,32 @@
+{
+  "audited_object": "evidence_test_device_003_housing_material_abs",
+  "audited_object_type": "Evidence",
+  "component": "evidence_creator",
+  "event": "evidence_created",
+  "object_id": "audit_evidence_test_device_003_housing_material_abs_evidence_created_000077",
+  "object_type": "Audit Event",
+  "ordering_information": 77,
+  "prior_state": {
+    "object_id": "evidence_test_device_003_housing_material_abs",
+    "status": "not_created"
+  },
+  "reason": "Evidence object created from extracted artifact.",
+  "resulting_state": {
+    "applicability_context": "unknown",
+    "content": "The housing is injection molded ABS.",
+    "directness": "direct",
+    "evidence_identity": "evidence_test_device_003_housing_material_abs",
+    "extracted_artifact_id": "artifact_source_test_device_003_manual_000003",
+    "modality": "text",
+    "object_id": "evidence_test_device_003_housing_material_abs",
+    "object_type": "Evidence",
+    "quality": "clear",
+    "source_id": "source_test_device_003_manual",
+    "source_location": "manual_excerpt.txt lines 2-2",
+    "source_reference": "sources/source_test_device_003_manual.txt",
+    "status": "candidate",
+    "supported_claims": []
+  },
+  "status": "recorded",
+  "trigger": "evidence_creator"
+}

@@ -1,0 +1,15 @@
+{
+  "applicability": "wrong-target",
+  "file_reference": "sources/source_test_device_005_wrong_target.txt",
+  "object_id": "source_test_device_005_wrong_target",
+  "object_type": "Source",
+  "original_file_reference": "fixtures/test_device_005_bad_source_exclusion/sources/manual_excerpt.txt",
+  "qualification_reason": "Wrong-target Source describes a different device and is excluded.",
+  "source_context": "manual excerpt",
+  "source_identity": "source_test_device_005_wrong_target",
+  "source_origin": "fixture",
+  "source_quality_note": "Excluded wrong-target Source; not eligible for Evidence production.",
+  "source_type": "manual",
+  "status": "excluded",
+  "target_device_context": "test device"
+}

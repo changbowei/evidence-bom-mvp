@@ -1,0 +1,35 @@
+{
+  "audited_object": "generated_views",
+  "audited_object_type": "Generated View",
+  "component": "view_generator",
+  "event": "view_generated",
+  "object_id": "audit_generated_views_view_generated_000017",
+  "object_type": "Audit Event",
+  "ordering_information": 17,
+  "prior_state": {
+    "status": "not_generated_in_this_run",
+    "view_key": "generated_views"
+  },
+  "reason": "Generated conceptual views from object stores.",
+  "resulting_state": {
+    "generated_from": "stores",
+    "generated_view": true,
+    "source_of_truth": false,
+    "view_files": [
+      "evidence_bom_view.md",
+      "source_view.md",
+      "evidence_view.md",
+      "claim_view.md",
+      "bom_item_view.md",
+      "material_view.md",
+      "unknown_gap_view.md",
+      "conflict_view.md",
+      "review_view.md",
+      "audit_view.md",
+      "downstream_handoff_view.md"
+    ],
+    "view_key": "generated_views"
+  },
+  "status": "recorded",
+  "trigger": "view_generator"
+}

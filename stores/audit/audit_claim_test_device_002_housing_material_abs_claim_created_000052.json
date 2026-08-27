@@ -1,0 +1,37 @@
+{
+  "audited_object": "claim_test_device_002_housing_material_abs",
+  "audited_object_type": "Claim",
+  "component": "claim_creator",
+  "event": "claim_created",
+  "object_id": "audit_claim_test_device_002_housing_material_abs_claim_created_000052",
+  "object_type": "Audit Event",
+  "ordering_information": 52,
+  "prior_state": {
+    "object_id": "claim_test_device_002_housing_material_abs",
+    "status": "not_created"
+  },
+  "reason": "Claim object created from Evidence or inference justification.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_002_housing_material_abs",
+    "claim_statement": "The housing material is ABS.",
+    "claim_type": "material_name",
+    "claim_value": "ABS",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_002_housing_material_abs",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_test_device_002_housing_material_abs"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "material_name",
+    "target_object": "item_test_device_002_housing"
+  },
+  "status": "recorded",
+  "trigger": "claim_creator"
+}

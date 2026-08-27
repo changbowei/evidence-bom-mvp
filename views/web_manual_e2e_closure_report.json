@@ -1,0 +1,1057 @@
+{
+  "baseline_checks": {
+    "blocking_issues": [],
+    "check_group": "baseline_checks",
+    "checks": [
+      {
+        "check_name": "baseline_integration_checks",
+        "message": "Skipped for caller-managed profile execution.",
+        "passed": true,
+        "path": "",
+        "status": "skipped"
+      }
+    ],
+    "passed": true,
+    "status": "skipped"
+  },
+  "blocking_issues": [],
+  "bom_integration_checks": {
+    "blocking_issues": [],
+    "check_group": "bom_integration_checks",
+    "checks": [
+      {
+        "check_name": "bom_decision_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_decision_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_decision_authorized",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_decision_claims",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_decision_excludes_process_claim",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_application_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_application_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_application_created_item",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_application_direct_support_blocked",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "bom_application_process_excluded",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_bom_integration_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_supporting_claim",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_no_direct_evidence_support",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_no_candidate_support",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_group",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_status",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_name",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_claim",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_evidence",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_grade_unknown",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_material_composition_unknown",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_process_claim_excluded",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_no_boundary_marker",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "web_bom_item_no_truth",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "item_web_device_001_housing",
+        "status": "passed"
+      },
+      {
+        "check_name": "no_web_uncertainty_objects",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "stores/conflict stores/unknown_gap",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "candidate_checks": {
+    "blocking_issues": [],
+    "check_group": "candidate_checks",
+    "checks": [
+      {
+        "check_name": "evidence_candidate_packet_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_evidence_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_candidate_packet_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_evidence_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_candidate_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_evidence_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_candidates_not_evidence",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_evidence_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_candidates_have_location",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_evidence_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "claim_candidate_packet_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "claim_candidate_packet_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "claim_candidate_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "claim_candidates_not_claims",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "claim_candidates_use_candidate_refs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_candidate_packet_web_device_001_000001",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "chain_checks": {
+    "blocking_issues": [],
+    "check_group": "chain_checks",
+    "checks": [
+      {
+        "check_name": "source_candidate_packet_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_packet_web_device_001",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_packet_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_packet_web_device_001",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_packet_web_device_001",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_status",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_packet_web_device_001",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_entry_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_entry_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_entry_status",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_only",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "source_candidate_required_flags",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_source_candidate_web_device_001_manual",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "claim_qualification_checks": {
+    "blocking_issues": [],
+    "check_group": "claim_qualification_checks",
+    "checks": [
+      {
+        "check_name": "qualification_decision_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_qualification_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualification_application_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_exists:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_status:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_decision:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_gate:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_truth:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_boundary_marker:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_exists:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_status:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_decision:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_gate:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_truth:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_boundary_marker:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_exists:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_status:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_decision:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_gate:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_truth:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "qualified_claim_no_boundary_marker:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "item_claim_bom_eligible",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "material_claim_bom_eligible",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "process_claim_qualified_normal_claim",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "process_claim_bom_excluded",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "process_claim_boundary_restricted",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "fixture_id": "web_device_001_candidate_conversion",
+  "generated_view_checks": {
+    "blocking_issues": [],
+    "check_group": "generated_view_checks",
+    "checks": [
+      {
+        "check_name": "evidence_bom_view_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_has_web_item",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_has_material_status",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_has_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_not_truth",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_disclaimer",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      },
+      {
+        "check_name": "evidence_bom_view_no_boundary_marker",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "views/evidence_bom_view.md",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "limitations": [
+    "Manual web-assisted closure verifies one controlled local fixture only.",
+    "Readiness remains ready_with_limitations because this is not a complete gold BOM.",
+    "Generated views summarize object stores and are not source of truth."
+  ],
+  "next_recommended_step": "Codex Step 41 - Web-assisted v0.2 Release Check",
+  "passed": true,
+  "review_conversion_checks": {
+    "blocking_issues": [],
+    "check_group": "review_conversion_checks",
+    "checks": [
+      {
+        "check_name": "review_packet_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_packet_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_packet_kind",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_packet_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_decision_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_decision_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_decision_kind",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_decision_application_block",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_decision_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_applied",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_evidence_outputs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_claim_outputs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "review_application_no_bom",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_candidate_review_application_web_device_001_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_exists:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_type:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_source:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_location:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_review:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_verbatim:evidence_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_exists:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_type:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_source:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_location:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_review:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_verbatim:evidence_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_exists:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_type:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_source:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_location:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_review:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_evidence_verbatim:evidence_web_device_001_housing_process_wording",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "evidence_web_device_001_housing_process_wording",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_exists:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_type:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_review:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_real_evidence_support:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_support_exists:claim_web_device_001_housing_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_exists",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_exists:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_type:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_review:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_real_evidence_support:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_support_exists:claim_web_device_001_housing_material_abs",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_housing_material_abs",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_exists:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_type:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_review:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_real_evidence_support:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      },
+      {
+        "check_name": "converted_claim_support_exists:claim_web_device_001_source_explicit_process_related",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "claim_web_device_001_source_explicit_process_related",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "source_cache_checks": {
+    "blocking_issues": [],
+    "check_group": "source_cache_checks",
+    "checks": [
+      {
+        "check_name": "registered_web_source_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_kind",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_origin",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_cached",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_provenance",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_qualified",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_latest_cache",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "registered_web_source_not_truth",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "source_web_device_001_manual",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_metadata_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_content_exists",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_type",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_hash",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_cached",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cache_artifact_provenance",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      },
+      {
+        "check_name": "cached_content_not_evidence",
+        "message": "Check passed.",
+        "passed": true,
+        "path": "web_cache_artifact_source_web_device_001_manual_000001",
+        "status": "passed"
+      }
+    ],
+    "passed": true,
+    "status": "passed"
+  },
+  "status": "passed",
+  "warnings": []
+}

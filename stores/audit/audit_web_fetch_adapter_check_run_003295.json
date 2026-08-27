@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_fetch_adapter_report",
+  "audited_object_type": "Web Fetch Adapter Report",
+  "component": "web_fetch_adapter",
+  "event": "web_fetch_adapter_check_run",
+  "object_id": "audit_web_fetch_adapter_check_run_003295",
+  "object_type": "Audit Event",
+  "ordering_information": 3295,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Disabled-by-default mock fetch adapter boundaries were checked without enabling network access.",
+  "resulting_state": {
+    "live_fetch_enabled": false,
+    "network_access_allowed": false,
+    "passed": true,
+    "reports": [
+      "views/web_fetch_adapter_report.json",
+      "views/web_fetch_adapter_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_fetch_adapter"
+}

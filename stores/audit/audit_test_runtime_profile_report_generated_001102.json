@@ -1,0 +1,25 @@
+{
+  "audited_object": "test_runtime_profile_report",
+  "audited_object_type": "Test Runtime Profile Report",
+  "component": "test_runtime_profiler",
+  "event": "test_runtime_profile_report_generated",
+  "object_id": "audit_test_runtime_profile_report_generated_001102",
+  "object_type": "Audit Event",
+  "ordering_information": 1102,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Runtime profile report was generated without changing knowledge stores or audit history.",
+  "resulting_state": {
+    "audit_event_count": 1101,
+    "passed": true,
+    "report_count": 62,
+    "reports": [
+      "views/test_runtime_profile_report.json",
+      "views/test_runtime_profile_report.md"
+    ],
+    "status": "warning"
+  },
+  "status": "recorded",
+  "trigger": "test_runtime_profiler"
+}

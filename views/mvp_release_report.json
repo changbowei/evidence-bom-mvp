@@ -1,0 +1,229 @@
+{
+  "ai_provider_status": {
+    "candidate_only": true,
+    "mock_provider_allowed": true,
+    "passed": true,
+    "real_provider_enabled": false,
+    "status": "passed"
+  },
+  "blocking_issues": [],
+  "documentation_checks": [
+    {
+      "check_name": "document:README.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "README.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/usage_guide.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/usage_guide.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/command_reference.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/command_reference.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/mvp_limitations.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/mvp_limitations.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/multi_fixture_e2e_suite.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/multi_fixture_e2e_suite.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/ai_candidate_generation.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/ai_candidate_generation.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/mvp_release_check.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/mvp_release_check.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/release_notes_mvp_v0_1.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/release_notes_mvp_v0_1.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/ai_provider_planning_decision.md",
+      "message": "Required documentation exists.",
+      "passed": true,
+      "path": "docs/ai_provider_planning_decision.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "readme_scope_statement",
+      "message": "README states MVP scope limitation.",
+      "passed": true,
+      "path": "README.md",
+      "status": "passed"
+    }
+  ],
+  "fixture_count": 5,
+  "fixtures": [
+    "test_device_001",
+    "test_device_002_material_known",
+    "test_device_003_process_boundary",
+    "test_device_004_material_conflict",
+    "test_device_005_bad_source_exclusion"
+  ],
+  "guardrail_checks": [
+    {
+      "check_name": "policy_validator",
+      "message": "Policy validator passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "message": "Validation runner passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "audit_replay",
+      "message": "Audit Replay passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "fixture_suite",
+      "message": "Fixture suite report passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "multi_fixture_suite",
+      "message": "Multi-fixture suite report passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "test_device_001_closure",
+      "message": "Current full fixture closure passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "release_boundaries",
+      "message": "Release boundary checks passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "ai_provider_not_enabled",
+      "message": "Real provider integration remains disabled.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Release candidate is a local MVP foundation, not a complete official BOM.",
+    "Fixture readiness is expected to remain ready_with_limitations.",
+    "Real AI provider integration remains deferred.",
+    "Generated views remain read-only summaries of object stores."
+  ],
+  "next_recommended_step": "Manual release tag or Codex Step 27 - Disabled-by-default AI Provider Adapter Design",
+  "passed": true,
+  "readiness_summary": [
+    {
+      "expected_status": "ready_with_limitations",
+      "fixture_id": "test_device_001",
+      "passed": true,
+      "status": "ready_with_limitations"
+    },
+    {
+      "expected_status": "ready_with_limitations",
+      "fixture_id": "test_device_002_material_known",
+      "passed": true,
+      "status": "ready_with_limitations"
+    },
+    {
+      "expected_status": "ready_with_limitations",
+      "fixture_id": "test_device_003_process_boundary",
+      "passed": true,
+      "status": "ready_with_limitations"
+    },
+    {
+      "expected_status": "ready_with_limitations",
+      "fixture_id": "test_device_004_material_conflict",
+      "passed": true,
+      "status": "ready_with_limitations"
+    },
+    {
+      "expected_status": "ready_with_limitations",
+      "fixture_id": "test_device_005_bad_source_exclusion",
+      "passed": true,
+      "status": "ready_with_limitations"
+    }
+  ],
+  "release_candidate": "mvp-v0.1",
+  "release_recommendation": "ready_to_tag_mvp_v0.1",
+  "report_checks": [
+    {
+      "check_name": "report:views/mvp_status_report.json",
+      "message": "Report passed.",
+      "passed": true,
+      "path": "views/mvp_status_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "report:views/multi_fixture_e2e_report.json",
+      "message": "Report passed.",
+      "passed": true,
+      "path": "views/multi_fixture_e2e_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "report:views/fixture_suite_report.json",
+      "message": "Report passed.",
+      "passed": true,
+      "path": "views/fixture_suite_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "report:views/mvp_closure_report.json",
+      "message": "Report passed.",
+      "passed": true,
+      "path": "views/mvp_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "report:views/audit_replay_report.json",
+      "message": "Report passed.",
+      "passed": true,
+      "path": "views/audit_replay_report.json",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

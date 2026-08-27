@@ -1,0 +1,28 @@
+{
+  "audited_object": "web_source_qualification_report",
+  "audited_object_type": "Web Source Qualification Report",
+  "component": "web_source_qualification",
+  "event": "web_source_qualification_check_run",
+  "object_id": "audit_web_source_qualification_report_web_source_qualification_check_run_002343",
+  "object_type": "Audit Event",
+  "ordering_information": 2343,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Web Source qualification states were validated without extraction or downstream object creation.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "evidence_candidate_eligible_count": 1,
+    "excluded_source_count": 0,
+    "passed": true,
+    "qualified_source_count": 1,
+    "reports": [
+      "views/web_source_qualification_report.json",
+      "views/web_source_qualification_report.md"
+    ],
+    "status": "passed",
+    "web_source_count": 1
+  },
+  "status": "recorded",
+  "trigger": "web_source_qualification"
+}

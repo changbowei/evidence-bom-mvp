@@ -1,0 +1,30 @@
+{
+  "blocking_issues": [],
+  "evidence_candidate_eligible_count": 1,
+  "excluded_source_count": 0,
+  "invalid_source_count": 0,
+  "limitations": [
+    "Qualified cached web Sources are eligible only for future Evidence candidate extraction.",
+    "Qualification does not create Evidence, Claims, BOM Items, or extracted artifacts.",
+    "Cached content remains Source content until later extraction and conversion steps."
+  ],
+  "next_recommended_step": "Codex Step 32 - Web Evidence Candidate Extraction",
+  "passed": true,
+  "qualified_source_count": 1,
+  "sources": [
+    {
+      "cache_status": "cached",
+      "can_produce_evidence_candidates": true,
+      "evidence_candidate_eligible": true,
+      "passed": true,
+      "provenance_status": "captured",
+      "qualification_decision": "qualified",
+      "qualification_status": "qualified_for_evidence_candidate_extraction",
+      "source_id": "source_web_device_001_manual"
+    }
+  ],
+  "status": "passed",
+  "violations": [],
+  "warnings": [],
+  "web_source_count": 1
+}

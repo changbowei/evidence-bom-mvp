@@ -1,0 +1,115 @@
+{
+  "blocking_issues": [],
+  "checks": [
+    {
+      "blocking_issues": [],
+      "check_name": "core_pipeline_objects",
+      "details": {
+        "bom_item_object": true,
+        "claim_object": true,
+        "evidence_object": true,
+        "extracted_artifact": true,
+        "gap_report_object": true,
+        "source_object": true,
+        "unknown_value_object": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "traceability_chain",
+      "details": {
+        "artifact_loaded": true,
+        "bom_item_loaded": true,
+        "claim_loaded": true,
+        "evidence_loaded": true,
+        "source_loaded": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "idempotency_expectations",
+      "details": {
+        "audit_events_may_append": true,
+        "core_objects_checked": 6,
+        "extracted_artifact_count": 1,
+        "reports_may_be_rewritten": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "material_unknown_and_gap",
+      "details": {
+        "bom_material_unknown": true,
+        "gap_report_exists": true,
+        "unknown_value_exists": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "generated_views",
+      "details": {
+        "audit_view.md": true,
+        "bom_item_view.md": true,
+        "claim_view.md": true,
+        "conflict_view.md": true,
+        "downstream_handoff_view.md": true,
+        "evidence_bom_view.md": true,
+        "evidence_view.md": true,
+        "material_view.md": true,
+        "review_view.md": true,
+        "source_view.md": true,
+        "unknown_gap_view.md": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "reports",
+      "details": {
+        "audit_replay_status": "passed",
+        "expected_checks_status": "passed",
+        "policy_passed": true,
+        "readiness_status": "ready_with_limitations",
+        "validation_passed": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    },
+    {
+      "blocking_issues": [],
+      "check_name": "boundary_outputs",
+      "details": {
+        "boundary_text_absent": true,
+        "validation_passed": true
+      },
+      "passed": true,
+      "status": "passed",
+      "warnings": []
+    }
+  ],
+  "fixture_id": "test_device_001",
+  "limitations": [
+    "Closure review inspects current fixture state and does not repair knowledge objects.",
+    "Fixture readiness is expected to remain ready_with_limitations because material is unresolved.",
+    "AI extraction remains disabled for this MVP foundation."
+  ],
+  "next_recommended_step": "Codex Step 20 - AI-assisted Evidence / Claim Candidate Generation Preparation",
+  "passed": true,
+  "status": "passed",
+  "warnings": []
+}

@@ -1,0 +1,43 @@
+{
+  "audited_object": "gap_test_device_004_cover_material_conflict",
+  "audited_object_type": "Gap Report",
+  "component": "unknown_gap_generator",
+  "event": "gap_report_created",
+  "object_id": "audit_gap_test_device_004_cover_material_conflict_gap_report_created_000123",
+  "object_type": "Audit Event",
+  "ordering_information": 123,
+  "prior_state": {
+    "object_id": "gap_test_device_004_cover_material_conflict",
+    "status": "not_created"
+  },
+  "reason": "Cover material has conflicting Source-backed Claims.",
+  "resulting_state": {
+    "applicability_context": "unknown",
+    "gap_target": "item_test_device_004_cover",
+    "gap_type": "material_conflict",
+    "human_review_decision": null,
+    "impact": "Blocks downstream use until material conflict is reviewed or resolved.",
+    "missingness_description": "Cover material has conflicting Source-backed Claims.",
+    "object_id": "gap_test_device_004_cover_material_conflict",
+    "object_type": "Gap Report",
+    "related_conflict": "conflict_test_device_004_cover_material",
+    "related_objects": [
+      {
+        "object_id": "item_test_device_004_cover",
+        "object_type": "BOM Item"
+      },
+      {
+        "object_id": "conflict_test_device_004_cover_material",
+        "object_type": "Conflict"
+      },
+      {
+        "object_id": "unknown_test_device_004_cover_material_conflict",
+        "object_type": "Unknown Value"
+      }
+    ],
+    "related_unknown": "unknown_test_device_004_cover_material_conflict",
+    "status": "open gap"
+  },
+  "status": "recorded",
+  "trigger": "unknown_gap_generator"
+}

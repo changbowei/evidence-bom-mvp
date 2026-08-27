@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_claim_bom_planning_report",
+  "audited_object_type": "Web Claim/BOM Planning Report",
+  "component": "web_claim_bom_planning_check",
+  "event": "web_claim_bom_planning_check_run",
+  "object_id": "audit_web_claim_bom_planning_check_run_002502",
+  "object_type": "Audit Event",
+  "ordering_information": 2502,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Future web Claim qualification and BOM integration boundaries were checked without applying them.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "planning_stage": "web_claim_qualification_and_bom_integration",
+    "reports": [
+      "views/web_claim_bom_planning_report.json",
+      "views/web_claim_bom_planning_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_claim_bom_planning_check"
+}

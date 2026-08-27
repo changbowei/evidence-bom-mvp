@@ -1,0 +1,51 @@
+{
+  "audited_object": "web_source_candidate_packet_web_device_001",
+  "audited_object_type": "Candidate Lifecycle",
+  "component": "web_source_candidate_intake",
+  "event": "web_source_candidate_packet_created",
+  "object_id": "audit_web_source_candidate_web_source_candidate_packet_web_device_001_created_000455",
+  "object_type": "Audit Event",
+  "ordering_information": 455,
+  "prior_state": {
+    "object_id": "web_source_candidate_packet_web_device_001",
+    "status": "not_created"
+  },
+  "reason": "Manual Web Source Candidate packet was recorded for later qualification and caching.",
+  "resulting_state": {
+    "audit_event": "audit_web_source_candidate_web_source_candidate_packet_web_device_001_created_000455",
+    "candidate_type": "web_source_candidate",
+    "candidates": [
+      {
+        "applicability_hint": "unknown",
+        "audit_required": true,
+        "authority_hint": "unknown",
+        "cache_required": true,
+        "candidate_id": "web_source_candidate_web_device_001_manual",
+        "candidate_object_type": "Web Source Candidate",
+        "candidate_status": "candidate",
+        "discovered_at": "manual_intake",
+        "discovery_method": "manual",
+        "notes": "Controlled local fixture metadata. URL and snippet are not evidence.",
+        "proposed_source_type": "webpage",
+        "qualification_required": true,
+        "result_snippet": "The Web Demo Device includes a housing and states housing material.",
+        "result_title": "Web Demo Device Manual",
+        "result_url": "https://example.com/web-demo-device-manual",
+        "risk_flags": [],
+        "search_query": "web demo device housing material",
+        "target_device_context": "Web Demo Device"
+      }
+    ],
+    "current_state": "candidate_intake",
+    "lifecycle_target": "web_source_candidate",
+    "object_id": "web_source_candidate_packet_web_device_001",
+    "object_type": "Candidate Lifecycle",
+    "previous_state": "none",
+    "provider": "manual",
+    "resulting_state": "candidate_intake",
+    "status": "candidate_intake",
+    "transition_reason": "Manual web result recorded as a candidate for later qualification and caching."
+  },
+  "status": "recorded",
+  "trigger": "web_source_candidate_intake"
+}

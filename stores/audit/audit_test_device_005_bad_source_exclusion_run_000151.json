@@ -1,0 +1,26 @@
+{
+  "audited_object": "test_device_005_bad_source_exclusion_end_to_end",
+  "audited_object_type": "End-to-End Fixture Run",
+  "component": "run_test_device_005_bad_source_exclusion",
+  "event": "test_device_005_bad_source_exclusion_run",
+  "object_id": "audit_test_device_005_bad_source_exclusion_run_000151",
+  "object_type": "Audit Event",
+  "ordering_information": 151,
+  "prior_state": {
+    "fixture_run": "not_recorded"
+  },
+  "reason": "Controlled bad-source exclusion fixture sequence executed.",
+  "resulting_state": {
+    "bom_items_created": false,
+    "can_source_produce_evidence": false,
+    "claims_created": false,
+    "evidence_created": false,
+    "expected_checks_passed": true,
+    "extraction_blocked": true,
+    "fixture_id": "test_device_005_bad_source_exclusion",
+    "source_id": "source_test_device_005_wrong_target",
+    "source_status": "excluded"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_005_bad_source_exclusion"
+}

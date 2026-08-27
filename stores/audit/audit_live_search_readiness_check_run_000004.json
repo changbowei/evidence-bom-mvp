@@ -1,0 +1,21 @@
+{
+  "audited_object": "live_search_readiness_report",
+  "audited_object_type": "Live Search Readiness Report",
+  "component": "live_search_readiness_check",
+  "event": "live_search_readiness_check_run",
+  "object_id": "audit_live_search_readiness_check_run_000004",
+  "object_type": "Audit Event",
+  "ordering_information": 3734,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Provider preintegration readiness was checked while provider execution remained disabled.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "next_step_recommendation": "ready_for_opt_in_real_provider_integration",
+    "risk_recommendation": "CONDITIONAL_GO",
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "live_search_readiness_check"
+}

@@ -1,0 +1,26 @@
+{
+  "audited_object": "web_candidate_review_report",
+  "audited_object_type": "Web Candidate Review Report",
+  "component": "web_candidate_review_planner",
+  "event": "web_candidate_review_planning_check_run",
+  "object_id": "audit_web_candidate_review_report_check_003351",
+  "object_type": "Audit Event",
+  "ordering_information": 3351,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Web candidate Review Packets were checked without applying review decisions or conversion.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "candidate_pairing_count": 3,
+    "passed": true,
+    "reports": [
+      "views/web_candidate_review_report.json",
+      "views/web_candidate_review_report.md"
+    ],
+    "review_packet_count": 1,
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_candidate_review_planner"
+}

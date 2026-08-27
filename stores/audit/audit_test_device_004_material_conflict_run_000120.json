@@ -1,0 +1,46 @@
+{
+  "audited_object": "conflict_test_device_004_cover_material",
+  "audited_object_type": "Conflict",
+  "component": "run_test_device_004_material_conflict",
+  "event": "conflict_created",
+  "object_id": "audit_test_device_004_material_conflict_run_000120",
+  "object_type": "Audit Event",
+  "ordering_information": 120,
+  "prior_state": {
+    "status": "not_created"
+  },
+  "reason": "Controlled fixture preserves conflicting material Claims.",
+  "resulting_state": {
+    "applicability_comparison": {
+      "claim_test_device_004_cover_material_abs": "unknown applicability",
+      "claim_test_device_004_cover_material_polycarbonate": "unknown applicability"
+    },
+    "conflict_target": "item_test_device_004_cover",
+    "conflict_type": "material",
+    "conflicting_claims": [
+      "claim_test_device_004_cover_material_abs",
+      "claim_test_device_004_cover_material_polycarbonate"
+    ],
+    "conflicting_values": [
+      "ABS",
+      "polycarbonate"
+    ],
+    "evidence_comparison": {
+      "claim_test_device_004_cover_material_abs": [
+        "evidence_test_device_004_cover_material_abs"
+      ],
+      "claim_test_device_004_cover_material_polycarbonate": [
+        "evidence_test_device_004_cover_material_polycarbonate"
+      ]
+    },
+    "human_review_decision": null,
+    "object_id": "conflict_test_device_004_cover_material",
+    "object_type": "Conflict",
+    "preferred_claim": null,
+    "remaining_uncertainty": "Sources conflict on cover material; no preferred material is selected.",
+    "resolution_rationale": "unresolved",
+    "status": "unresolved"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_004_material_conflict"
+}

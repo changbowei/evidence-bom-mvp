@@ -1,0 +1,11 @@
+{
+  "artifact_id": "artifact_source_test_device_003_manual_000003",
+  "artifact_type": "extracted_text",
+  "content_file": "extracted/artifact_source_test_device_003_manual_000003.txt",
+  "created_from_source_status": "qualified",
+  "extraction_status": "succeeded",
+  "limitation": "",
+  "modality": "text",
+  "source_id": "source_test_device_003_manual",
+  "source_reference": "sources/source_test_device_003_manual.txt"
+}

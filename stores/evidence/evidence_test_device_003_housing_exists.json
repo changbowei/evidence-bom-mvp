@@ -1,0 +1,16 @@
+{
+  "applicability_context": "unknown",
+  "content": "The test device includes a housing.",
+  "directness": "direct",
+  "evidence_identity": "evidence_test_device_003_housing_exists",
+  "extracted_artifact_id": "artifact_source_test_device_003_manual_000003",
+  "modality": "text",
+  "object_id": "evidence_test_device_003_housing_exists",
+  "object_type": "Evidence",
+  "quality": "clear",
+  "source_id": "source_test_device_003_manual",
+  "source_location": "manual_excerpt.txt lines 1-1",
+  "source_reference": "sources/source_test_device_003_manual.txt",
+  "status": "candidate",
+  "supported_claims": []
+}

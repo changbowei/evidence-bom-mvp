@@ -1,0 +1,79 @@
+{
+  "blocking_issues": [],
+  "bom_created_count": 0,
+  "boundary_checks": [
+    {
+      "check_name": "mock_search_fixture_exists",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_search_fixture_validates",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_candidate_only:web_source_candidate_packet_mock_search_001",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_candidate_intake_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "web_fetch_adapter_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    }
+  ],
+  "claim_created_count": 0,
+  "evidence_created_count": 0,
+  "limitations": [
+    "Step 45 supports local mock search result JSON only.",
+    "Search results, snippets, and URLs are not Evidence.",
+    "The adapter can create Web Source Candidate packets only; Source registration and all downstream steps remain separate."
+  ],
+  "live_search_enabled": false,
+  "mock_payload_count": 1,
+  "network_access_allowed": false,
+  "next_recommended_step": "Codex Step 46 - Mocked Search-to-Source-Candidate Demo Closure",
+  "passed": true,
+  "runtime_checks": [
+    {
+      "check_name": "no_live_search_runtime_markers",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "search_result_candidate_count": 2,
+  "source_object_created_count": 0,
+  "status": "passed",
+  "warnings": [],
+  "web_source_candidate_packet_count": 1
+}

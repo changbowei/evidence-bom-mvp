@@ -1,0 +1,616 @@
+{
+  "baseline_checks": [
+    {
+      "check_name": "mock_search_release_report_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_mock_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_search_release_report_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_mock_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_search_release_report_recommends_ready",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_mock_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_search_mock_release_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "policy_validator",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_fast",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_web",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_acceptance",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 1
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_report_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_v0_2_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_report_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_v0_2_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_report_recommends_ready",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_v0_2_release_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "blocking_issues": [],
+  "boundary_checks": [
+    {
+      "check_name": "live_search_disabled_by_default",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "explicit_operator_command",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "explicit_configuration",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_background_search",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_release_check_live_search",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_live_internet_tests",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "dry_run_or_mock_mode",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "background_search_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "release_check_runs_live_search",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "live_internet_tests_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "env_silently_enables_search",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_output_candidate_only",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_result_candidate_payload",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_candidate_packet",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_results_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "snippets_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "urls_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "rank_not_authority",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_direct_source_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_direct_evidence_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_search_to_bom",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "snippets_are_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "urls_are_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "rank_is_authority",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "direct_source_creation_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "direct_evidence_creation_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "claim_creation_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "bom_creation_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "provenance_metadata_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_run_id_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_query_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "target_device_context_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "operator_label_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "requested_at_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_provider_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "provider_mode_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "live_search_enabled_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "network_access_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_id_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "rank_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_title_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_url_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_snippet_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_timestamp_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "retrieval_notes_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "provider_metadata_hash_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "provenance_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "evidence_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "source_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "qualification_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "cache_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "audit_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "metadata_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    }
+  ],
+  "documentation_checks": [
+    {
+      "check_name": "document:docs/live_search_adapter_plan.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_adapter_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/live_search_disabled_by_default_policy.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_disabled_by_default_policy.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/live_search_provider_boundary.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_provider_boundary.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/live_search_result_provenance.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_result_provenance.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/live_search_to_candidate_workflow.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_to_candidate_workflow.md",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Step 48 is planning only and does not implement live search.",
+    "Future live search must remain disabled by default until a separately gated implementation step.",
+    "Search results, snippets, URLs, and rank remain untrusted candidate metadata only."
+  ],
+  "next_recommended_step": "Codex Step 49 - Disabled Live Search Adapter Skeleton or Search Workflow CLI Demo",
+  "passed": true,
+  "planning_stage": "disabled_by_default_live_search_adapter",
+  "runtime_checks": [
+    {
+      "check_name": "no_live_search_runtime_markers",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    },
+    {
+      "check_name": "baseline_no_api_keys_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_disabled_by_default_policy.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_required_api_key_phrase:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_required_api_key_phrase:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_required_api_key_phrase:3",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_required_api_key_phrase:4",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_required_api_key_phrase:5",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/live_search_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_search_api_key_markers_in_scripts",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "audit_events": [
+    "audit_web_bom_integration_application_web_device_001_000001_created_000783"
+  ],
+  "blocking_issues": [],
+  "bom_integration_decision_id": "web_bom_integration_decision_web_device_001_000001",
+  "boundary_checks": {
+    "claim_support_required": true,
+    "direct_evidence_to_bom_blocked": true,
+    "material_claim_applied": true,
+    "process_claims_excluded": true
+  },
+  "conflict_resolution_performed": false,
+  "created_bom_items": [
+    "item_web_device_001_housing"
+  ],
+  "direct_evidence_to_bom_performed": false,
+  "excluded_claims": [
+    "claim_web_device_001_source_explicit_process_related"
+  ],
+  "integrated_claims": [
+    "claim_web_device_001_housing_exists",
+    "claim_web_device_001_housing_material_abs"
+  ],
+  "material_claims_applied": [
+    "claim_web_device_001_housing_material_abs"
+  ],
+  "object_id": "web_bom_integration_application_web_device_001_000001",
+  "object_type": "Review Application",
+  "process_claims_excluded": [
+    "claim_web_device_001_source_explicit_process_related"
+  ],
+  "status": "applied",
+  "unknown_closure_performed": false,
+  "warnings": []
+}

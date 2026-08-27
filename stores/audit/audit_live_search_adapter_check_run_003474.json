@@ -1,0 +1,25 @@
+{
+  "audited_object": "live_search_adapter_report",
+  "audited_object_type": "Live Search Adapter Report",
+  "component": "disabled_live_search_adapter",
+  "event": "live_search_adapter_check_run",
+  "object_id": "audit_live_search_adapter_check_run_003474",
+  "object_type": "Audit Event",
+  "ordering_information": 3474,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "The disabled live search boundary was checked without provider or network activity.",
+  "resulting_state": {
+    "live_search_enabled": false,
+    "network_access_allowed": false,
+    "passed": true,
+    "reports": [
+      "views/live_search_adapter_report.json",
+      "views/live_search_adapter_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "live_search_adapter"
+}

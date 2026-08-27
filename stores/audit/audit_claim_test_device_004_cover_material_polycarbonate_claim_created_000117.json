@@ -1,0 +1,37 @@
+{
+  "audited_object": "claim_test_device_004_cover_material_polycarbonate",
+  "audited_object_type": "Claim",
+  "component": "claim_creator",
+  "event": "claim_created",
+  "object_id": "audit_claim_test_device_004_cover_material_polycarbonate_claim_created_000117",
+  "object_type": "Audit Event",
+  "ordering_information": 117,
+  "prior_state": {
+    "object_id": "claim_test_device_004_cover_material_polycarbonate",
+    "status": "not_created"
+  },
+  "reason": "Claim object created from Evidence or inference justification.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_004_cover_material_polycarbonate",
+    "claim_statement": "The cover material is polycarbonate.",
+    "claim_type": "material_name",
+    "claim_value": "polycarbonate",
+    "confidence": "supported by controlled fixture Source B",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_004_cover_material_polycarbonate",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_test_device_004_cover_material_polycarbonate"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "material_name",
+    "target_object": "item_test_device_004_cover"
+  },
+  "status": "recorded",
+  "trigger": "claim_creator"
+}

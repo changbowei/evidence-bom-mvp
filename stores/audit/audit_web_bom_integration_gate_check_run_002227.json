@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_bom_integration_gate_report",
+  "audited_object_type": "Web BOM Integration Gate Report",
+  "component": "web_bom_integration_gate",
+  "event": "web_bom_integration_gate_check_run",
+  "object_id": "audit_web_bom_integration_gate_check_run_002227",
+  "object_type": "Audit Event",
+  "ordering_information": 2227,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Web BOM integration gate dry-run was evaluated without BOM object mutation.",
+  "resulting_state": {
+    "actual_web_bom_object_count": 1,
+    "dry_run_bom_item_plan_count": 1,
+    "passed": true,
+    "reports": [
+      "views/web_bom_integration_gate_report.json",
+      "views/web_bom_integration_gate_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_bom_integration_gate"
+}

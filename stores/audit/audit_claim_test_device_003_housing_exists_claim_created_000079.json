@@ -1,0 +1,37 @@
+{
+  "audited_object": "claim_test_device_003_housing_exists",
+  "audited_object_type": "Claim",
+  "component": "claim_creator",
+  "event": "claim_created",
+  "object_id": "audit_claim_test_device_003_housing_exists_claim_created_000079",
+  "object_type": "Audit Event",
+  "ordering_information": 79,
+  "prior_state": {
+    "object_id": "claim_test_device_003_housing_exists",
+    "status": "not_created"
+  },
+  "reason": "Claim object created from Evidence or inference justification.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_003_housing_exists",
+    "claim_statement": "The test device includes a housing.",
+    "claim_type": "item_existence",
+    "claim_value": "housing",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_003_housing_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_test_device_003_housing_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "test_device_003_process_boundary"
+  },
+  "status": "recorded",
+  "trigger": "claim_creator"
+}

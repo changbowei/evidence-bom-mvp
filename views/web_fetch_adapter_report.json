@@ -1,0 +1,55 @@
+{
+  "adapter_enabled": false,
+  "blocking_issues": [],
+  "bom_created_count": 0,
+  "boundary_checks": [
+    {
+      "check_name": "adapter_disabled_by_default",
+      "passed": true,
+      "path": "config/web_fetch_adapter_config.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_evidence_created_by_adapter",
+      "passed": true,
+      "path": "stores/evidence",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_claim_created_by_adapter",
+      "passed": true,
+      "path": "stores/claim",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_bom_created_by_adapter",
+      "passed": true,
+      "path": "stores/bom",
+      "status": "passed"
+    }
+  ],
+  "cache_artifact_count": 1,
+  "claim_created_count": 0,
+  "evidence_created_count": 0,
+  "limitations": [
+    "Step 44 supports mock/local-file transport only.",
+    "The adapter remains disabled for live network fetch.",
+    "Mock fetch creates cache/provenance artifacts only and does not create Evidence, Claims, or BOM Items."
+  ],
+  "live_fetch_enabled": false,
+  "mock_fetch_enabled": true,
+  "mock_fetch_result_count": 0,
+  "network_access_allowed": false,
+  "next_recommended_step": "Codex Step 45 - Disabled-by-default Live Web Fetch Adapter Design Review or Search Result Adapter Planning",
+  "passed": true,
+  "runtime_checks": [
+    {
+      "check_name": "no_live_fetch_runtime_markers",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

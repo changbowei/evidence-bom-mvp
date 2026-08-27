@@ -1,0 +1,2 @@
+The test device includes a battery pack.
+The source does not specify the battery pack material.

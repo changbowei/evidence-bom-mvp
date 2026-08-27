@@ -1,0 +1,27 @@
+{
+  "blocking_issues": [],
+  "candidate_count": 3,
+  "invalid_candidate_count": 0,
+  "limitations": [
+    "Evidence Candidate packets are not Evidence objects.",
+    "Cached web content remains Source content until later validation, review, and conversion.",
+    "Step 32 does not create Claims, BOM Items, extracted artifacts, or downstream truth state."
+  ],
+  "next_recommended_step": "Codex Step 33 - Web Claim Candidate Generation",
+  "packet_count": 1,
+  "packets": [
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_count": 3,
+      "object_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "passed": true,
+      "source_id": "source_web_device_001_manual",
+      "status": "candidate_extracted"
+    }
+  ],
+  "passed": true,
+  "status": "passed",
+  "valid_candidate_count": 3,
+  "violations": [],
+  "warnings": []
+}

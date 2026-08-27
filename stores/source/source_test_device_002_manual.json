@@ -1,0 +1,15 @@
+{
+  "applicability": "unknown",
+  "file_reference": "sources/source_test_device_002_manual.txt",
+  "object_id": "source_test_device_002_manual",
+  "object_type": "Source",
+  "original_file_reference": "fixtures/test_device_002_material_known/sources/manual_excerpt.txt",
+  "qualification_reason": "Controlled fixture Source is in scope for test_device_002_material_known.",
+  "source_context": "manual excerpt",
+  "source_identity": "source_test_device_002_manual",
+  "source_origin": "fixture",
+  "source_quality_note": "Controlled fixture excerpt for known material.",
+  "source_type": "manual",
+  "status": "qualified",
+  "target_device_context": "test device"
+}

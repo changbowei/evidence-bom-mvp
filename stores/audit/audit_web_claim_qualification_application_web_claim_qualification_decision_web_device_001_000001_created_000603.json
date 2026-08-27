@@ -1,0 +1,43 @@
+{
+  "audited_object": "web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001",
+  "audited_object_type": "Review Application",
+  "component": "web_claim_qualification_gate",
+  "event": "web_claim_qualification_application_created",
+  "object_id": "audit_web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001_created_000603",
+  "object_type": "Audit Event",
+  "ordering_information": 603,
+  "prior_state": {
+    "object_id": "web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001",
+    "status": "not_created"
+  },
+  "reason": "Web Claim qualification decision was applied without BOM integration.",
+  "resulting_state": {
+    "audit_events": [
+      "audit_web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001_created_000603"
+    ],
+    "blocking_issues": [],
+    "bom_integration_performed": false,
+    "bom_item_created": false,
+    "boundary_checks": {
+      "bom_integration_blocked": true,
+      "process_boundary_preserved": true,
+      "qualification_only": true
+    },
+    "conflict_resolution_performed": false,
+    "deferred_claims": [],
+    "object_id": "web_claim_qualification_application_web_claim_qualification_decision_web_device_001_000001",
+    "object_type": "Review Application",
+    "qualification_decision_id": "web_claim_qualification_decision_web_device_001_000001",
+    "qualified_claims": [
+      "claim_web_device_001_housing_exists",
+      "claim_web_device_001_housing_material_abs",
+      "claim_web_device_001_source_explicit_process_related"
+    ],
+    "rejected_claims": [],
+    "status": "applied",
+    "unknown_closure_performed": false,
+    "warnings": []
+  },
+  "status": "recorded",
+  "trigger": "web_claim_qualification_gate"
+}

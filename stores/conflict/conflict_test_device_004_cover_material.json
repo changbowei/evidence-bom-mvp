@@ -1,0 +1,31 @@
+{
+  "applicability_comparison": {
+    "claim_test_device_004_cover_material_abs": "unknown applicability",
+    "claim_test_device_004_cover_material_polycarbonate": "unknown applicability"
+  },
+  "conflict_target": "item_test_device_004_cover",
+  "conflict_type": "material",
+  "conflicting_claims": [
+    "claim_test_device_004_cover_material_abs",
+    "claim_test_device_004_cover_material_polycarbonate"
+  ],
+  "conflicting_values": [
+    "ABS",
+    "polycarbonate"
+  ],
+  "evidence_comparison": {
+    "claim_test_device_004_cover_material_abs": [
+      "evidence_test_device_004_cover_material_abs"
+    ],
+    "claim_test_device_004_cover_material_polycarbonate": [
+      "evidence_test_device_004_cover_material_polycarbonate"
+    ]
+  },
+  "human_review_decision": null,
+  "object_id": "conflict_test_device_004_cover_material",
+  "object_type": "Conflict",
+  "preferred_claim": null,
+  "remaining_uncertainty": "Sources conflict on cover material; no preferred material is selected.",
+  "resolution_rationale": "unresolved",
+  "status": "unresolved"
+}

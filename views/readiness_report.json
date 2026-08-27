@@ -1,0 +1,171 @@
+{
+  "audit_replay_status": {
+    "audit_event_count": 213,
+    "limitations": [
+      "Replay reconstructs event order and object transitions from audit records.",
+      "Replay reports are not readiness decisions.",
+      "Replay does not modify knowledge objects."
+    ],
+    "missing": false,
+    "passed": true,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "blocking_reasons": [],
+  "downstream_handoff_gates": [
+    {
+      "blocks_handoff": false,
+      "gate_name": "material_field_presence_gate",
+      "reason": "Material fields are present when BOM Items exist.",
+      "status": "passed"
+    },
+    {
+      "blocks_handoff": false,
+      "gate_name": "material_uncertainty_visibility_gate",
+      "reason": "Material uncertainty remains visible when present.",
+      "status": "passed"
+    },
+    {
+      "blocks_handoff": false,
+      "gate_name": "downstream_limitation_gate",
+      "reason": "Downstream limitations are explicit.",
+      "status": "warning"
+    },
+    {
+      "blocks_handoff": false,
+      "gate_name": "audit_reference_gate",
+      "reason": "Audit Replay report is available.",
+      "status": "passed"
+    },
+    {
+      "blocks_handoff": false,
+      "gate_name": "process_boundary_gate",
+      "reason": "Process boundary policy passed.",
+      "status": "passed"
+    }
+  ],
+  "expected_checks_status": {
+    "expected_check_count": 14,
+    "failure_count": 0,
+    "limitations": [
+      "Expected checks are partial fixture checks and do not require a complete gold BOM.",
+      "Reports summarize passed runs without listing every check line."
+    ],
+    "missing": false,
+    "negative_check_count": 10,
+    "passed": true,
+    "status": "passed"
+  },
+  "fixture_id": "test_device_002_material_known",
+  "generated_from": [
+    "policy validator",
+    "validation runner",
+    "expected checks report",
+    "audit replay report",
+    "generated views",
+    "object stores"
+  ],
+  "limitations": [
+    "Unknown Values remain explicit.",
+    "Gap Reports remain explicit.",
+    "Material uncertainty remains explicit.",
+    "Expected checks are partial fixture checks and do not require a complete gold BOM.",
+    "Reports summarize passed runs without listing every check line.",
+    "Replay reconstructs event order and object transitions from audit records.",
+    "Replay reports are not readiness decisions.",
+    "Replay does not modify knowledge objects.",
+    "No complete gold BOM is present for this fixture."
+  ],
+  "passed": true,
+  "policy_status": {
+    "passed": true,
+    "process_boundary_policy": "passed",
+    "status": "passed",
+    "violation_count": 0,
+    "violation_paths": []
+  },
+  "release_gates": [
+    {
+      "blocks_release": false,
+      "gate_name": "policy_gate",
+      "reason": "Policy validator passed.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "validation_gate",
+      "reason": "Validation runner passed.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "expected_checks_gate",
+      "reason": "Expected checks passed.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "audit_replay_gate",
+      "reason": "Audit Replay passed.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "view_consistency_gate",
+      "reason": "Required generated views are present and marked read-only.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "traceability_gate",
+      "reason": "Traceability checks passed.",
+      "status": "passed"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "unknown_gap_explicitness_gate",
+      "reason": "Unresolved Unknown or Gap objects are explicit.",
+      "status": "warning"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "material_gate",
+      "reason": "Material uncertainty is explicit.",
+      "status": "warning"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "review_structure_gate",
+      "reason": "No review decisions exist yet.",
+      "status": "warning"
+    },
+    {
+      "blocks_release": false,
+      "gate_name": "process_boundary_gate",
+      "reason": "Process boundary policy passed.",
+      "status": "passed"
+    }
+  ],
+  "status": "ready_with_limitations",
+  "validation_status": {
+    "failed_rule_count": 0,
+    "passed": true,
+    "rule_count": 12,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "view_status": {
+    "invalid_metadata_views": [],
+    "missing_views": [],
+    "passed": true,
+    "required_view_count": 11,
+    "status": "passed",
+    "truth_authority_views": []
+  },
+  "warnings": [
+    "unknown_gap_explicitness_gate: Unresolved Unknown or Gap objects are explicit.",
+    "material_gate: Material uncertainty is explicit.",
+    "review_structure_gate: No review decisions exist yet.",
+    "downstream_limitation_gate: Downstream limitations are explicit."
+  ]
+}

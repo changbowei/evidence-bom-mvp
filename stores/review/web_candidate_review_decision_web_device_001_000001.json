@@ -1,0 +1,78 @@
+{
+  "audit_events": [
+    "audit_web_candidate_review_decision_web_device_001_000001_created_000463"
+  ],
+  "bom_integration_authorized": false,
+  "boundary_checks": {
+    "bom_integration_blocked": true,
+    "candidate_conversion_only": true,
+    "claim_qualification_blocked": true,
+    "process_boundary_preserved": true
+  },
+  "claim_candidate_decisions": [
+    {
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_001",
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "rationale": "Reviewer accepts explicit controlled Claim Candidate for conversion.",
+      "required_evidence_candidate_ids": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_001"
+      ],
+      "target_claim_object_id": "claim_web_device_001_housing_exists"
+    },
+    {
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_002",
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "rationale": "Reviewer accepts explicit controlled Claim Candidate for conversion.",
+      "required_evidence_candidate_ids": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_002"
+      ],
+      "target_claim_object_id": "claim_web_device_001_housing_material_abs"
+    },
+    {
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_003",
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "rationale": "Reviewer accepts explicit controlled Claim Candidate for conversion.",
+      "required_evidence_candidate_ids": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_003"
+      ],
+      "target_claim_object_id": "claim_web_device_001_source_explicit_process_related"
+    }
+  ],
+  "conversion_authorized": true,
+  "decided_at": "2026-07-27T20:45:16+00:00",
+  "decision_rationale": "Controlled local web fixture accepts explicit candidates for Evidence and Claim conversion only.",
+  "decision_type": "web_candidate_conversion_decision",
+  "evidence_candidate_decisions": [
+    {
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+      "rationale": "Reviewer accepts controlled verbatim local fixture excerpt for conversion.",
+      "target_evidence_object_id": "evidence_web_device_001_housing_exists"
+    },
+    {
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+      "rationale": "Reviewer accepts controlled verbatim local fixture excerpt for conversion.",
+      "target_evidence_object_id": "evidence_web_device_001_housing_material_abs"
+    },
+    {
+      "conversion_allowed": true,
+      "decision": "accept_for_conversion",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+      "rationale": "Reviewer accepts controlled verbatim local fixture excerpt for conversion.",
+      "target_evidence_object_id": "evidence_web_device_001_housing_process_wording"
+    }
+  ],
+  "notes": "Deferred entries may be changed to accept_for_conversion with explicit target ids before application.",
+  "object_id": "web_candidate_review_decision_web_device_001_000001",
+  "object_type": "Review Decision",
+  "review_packet_id": "web_candidate_review_packet_web_device_001_000001",
+  "reviewer": "operator",
+  "status": "decision_recorded",
+  "target_review_application_id": "web_candidate_review_application_web_device_001_000001"
+}

@@ -1,0 +1,26 @@
+{
+  "audited_object": "test_device_003_process_boundary_end_to_end",
+  "audited_object_type": "End-to-End Fixture Run",
+  "component": "run_test_device_003_process_boundary",
+  "event": "test_device_003_process_boundary_run",
+  "object_id": "audit_test_device_003_process_boundary_run_000089",
+  "object_type": "Audit Event",
+  "ordering_information": 89,
+  "prior_state": {
+    "fixture_run": "not_recorded"
+  },
+  "reason": "Controlled process-boundary fixture sequence executed.",
+  "resulting_state": {
+    "bom_item_id": "item_test_device_003_housing",
+    "expected_checks_passed": true,
+    "fixture_id": "test_device_003_process_boundary",
+    "material_claim_id": "claim_test_device_003_housing_material_abs",
+    "material_evidence_id": "evidence_test_device_003_housing_material_abs",
+    "material_status": "material_known",
+    "process_wording_claim_id": "claim_test_device_003_source_explicit_process_related",
+    "process_wording_evidence_id": "evidence_test_device_003_housing_process_wording",
+    "source_id": "source_test_device_003_manual"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_003_process_boundary"
+}

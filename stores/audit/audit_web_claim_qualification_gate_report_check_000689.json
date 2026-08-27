@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_claim_qualification_gate_report",
+  "audited_object_type": "Web Claim Qualification Gate Report",
+  "component": "web_claim_qualification_gate",
+  "event": "web_claim_qualification_gate_check_run",
+  "object_id": "audit_web_claim_qualification_gate_report_check_000689",
+  "object_type": "Audit Event",
+  "ordering_information": 689,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Web Claim qualification gate state was checked without BOM integration.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "qualified_web_claim_count": 3,
+    "reports": [
+      "views/web_claim_qualification_gate_report.json",
+      "views/web_claim_qualification_gate_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_claim_qualification_gate"
+}

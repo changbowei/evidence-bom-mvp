@@ -1,0 +1,346 @@
+{
+  "baseline_checks": [
+    {
+      "check_name": "policy_validator",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_fast",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_web",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "check_profiles_acceptance",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 1
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_v0_2_release_check",
+      "details": {
+        "blocking_issue_count": 0,
+        "warning_count": 0
+      },
+      "message": "Check passed.",
+      "passed": true,
+      "path": "",
+      "status": "passed"
+    }
+  ],
+  "blocking_issues": [],
+  "boundary_checks": [
+    {
+      "check_name": "fetch_disabled_by_default",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "explicit_operator_action",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_silent_env_enable",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_live_internet_tests",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "dry_run_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "mocked_fetch_tests",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "cache_artifact_only",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetched_content_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "untrusted_source_content",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "prompt_injection_risk",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_automatic_search",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_release_fetch",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetch_creates_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetch_creates_claims",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetch_creates_bom",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "automatic_search_allowed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "live_tests_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_*.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "source_id_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "source_url_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "requested_at_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetched_at_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "response_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "final_url_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "redirect_chain_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "content_hash_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "cache_artifact_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "evidence_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "extraction_status_required",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "metadata_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    }
+  ],
+  "documentation_checks": [
+    {
+      "check_name": "document:docs/web_fetch_adapter_plan.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_adapter_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/web_fetch_safety_boundaries.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_safety_boundaries.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/web_fetch_provenance_requirements.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_provenance_requirements.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "document:docs/web_fetch_disabled_by_default_policy.md",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "docs/web_fetch_disabled_by_default_policy.md",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Step 43 is planning only and does not implement URL fetching.",
+    "Future fetch support must be disabled by default and operator-controlled.",
+    "Fetched content would be cached Source content only, not Evidence, Claims, or BOM Items."
+  ],
+  "next_recommended_step": "Codex Step 44 - Mocked Web Fetch Adapter Skeleton or CLI Demo Walkthrough",
+  "passed": true,
+  "planning_stage": "disabled_by_default_web_fetch_adapter",
+  "runtime_checks": [
+    {
+      "check_name": "no_fetch_runtime_markers",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_fetch_runtime_markers",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

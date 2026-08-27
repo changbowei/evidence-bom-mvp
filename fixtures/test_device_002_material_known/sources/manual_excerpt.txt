@@ -1,0 +1,2 @@
+The test device includes a housing.
+The housing material is ABS.

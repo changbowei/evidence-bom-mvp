@@ -1,0 +1,27 @@
+{
+  "audited_object": "web_claim_candidate_report",
+  "audited_object_type": "Web Claim Candidate Report",
+  "component": "web_claim_candidate_generator",
+  "event": "web_claim_candidate_check_run",
+  "object_id": "audit_web_claim_candidate_web_claim_candidate_report_check_001971",
+  "object_type": "Audit Event",
+  "ordering_information": 1971,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Web Claim Candidate packets were validated without creating Claims or downstream objects.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "candidate_count": 3,
+    "packet_count": 1,
+    "passed": true,
+    "process_related_candidate_count": 1,
+    "reports": [
+      "views/web_claim_candidate_report.json",
+      "views/web_claim_candidate_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_claim_candidate_generator"
+}

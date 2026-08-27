@@ -1,0 +1,27 @@
+{
+  "blocking_issues": [],
+  "bom_integration_application_count": 1,
+  "bom_integration_decision_count": 1,
+  "created_web_bom_item_count": 1,
+  "created_web_bom_items": [
+    "item_web_device_001_housing"
+  ],
+  "direct_evidence_to_bom_violation_count": 0,
+  "integrated_claim_count": 2,
+  "limitations": [
+    "Step 39B creates one controlled web-derived BOM Item only.",
+    "Generated views remain summaries and are not source of truth.",
+    "Broader web-derived BOM integration remains deferred."
+  ],
+  "material_claim_applied_count": 1,
+  "material_conflict_count": 0,
+  "material_known_count": 1,
+  "next_recommended_step": "Codex Step 40 - Manual Web-assisted E2E Demo Closure",
+  "passed": true,
+  "process_boundary_violation_count": 0,
+  "process_claim_excluded_count": 1,
+  "source_of_truth_violation_count": 0,
+  "status": "passed",
+  "unknown_gap_created_count": 0,
+  "warnings": []
+}

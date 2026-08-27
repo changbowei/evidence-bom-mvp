@@ -1,0 +1,72 @@
+{
+  "applicability": "unknown",
+  "audit_references": [],
+  "bom_item_identity": "item_test_device_003_housing",
+  "candidate_lifecycle": [],
+  "conflict_links": [],
+  "derivation_mode": "claim_integrated",
+  "gap_links": [],
+  "human_review_decisions": [],
+  "item_name": "housing",
+  "item_role": "enclosure_component",
+  "material_claims": [
+    "claim_test_device_003_housing_material_abs"
+  ],
+  "material_evidence": [
+    "evidence_test_device_003_housing_material_abs"
+  ],
+  "material_field_group": {
+    "coating_surface_finish": {
+      "status": "unknown",
+      "unknown_reason": "not stated by material support"
+    },
+    "material_applicability": "unknown",
+    "material_category": {
+      "status": "unknown",
+      "unknown_reason": "not stated by material support"
+    },
+    "material_claims": [
+      "claim_test_device_003_housing_material_abs"
+    ],
+    "material_composition": {
+      "status": "unknown",
+      "unknown_reason": "not stated by material support"
+    },
+    "material_confidence": null,
+    "material_conflicts": [],
+    "material_evidence": [
+      "evidence_test_device_003_housing_material_abs"
+    ],
+    "material_gaps": [],
+    "material_grade": {
+      "status": "unknown",
+      "unknown_reason": "not stated by material support"
+    },
+    "material_name": "ABS",
+    "material_review": [],
+    "material_status": "material_known",
+    "material_unknown": {
+      "affected_fields": [],
+      "status": "closed unknown",
+      "unknown_reason": "material known from support",
+      "unknown_target": "material field group"
+    }
+  },
+  "material_review": [],
+  "material_unknown": {
+    "affected_fields": [],
+    "status": "closed unknown",
+    "unknown_reason": "material known from support",
+    "unknown_target": "material field group"
+  },
+  "object_id": "item_test_device_003_housing",
+  "object_type": "BOM Item",
+  "parent_item": null,
+  "quantity": null,
+  "status": "candidate",
+  "structural_type": "Component",
+  "supporting_claims": [
+    "claim_test_device_003_housing_exists"
+  ],
+  "unknown_values": []
+}

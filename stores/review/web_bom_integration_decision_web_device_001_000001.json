@@ -1,0 +1,30 @@
+{
+  "audit_events": [
+    "audit_web_bom_integration_decision_web_device_001_000001_created_000778"
+  ],
+  "bom_integration_authorized": true,
+  "boundary_checks": {
+    "candidate_support_blocked": true,
+    "claim_support_required": true,
+    "direct_evidence_to_bom_blocked": true,
+    "generated_view_not_truth": true,
+    "material_from_claim_support": true,
+    "process_claims_excluded": true,
+    "qualified_claims_required": true
+  },
+  "decided_at": "2026-07-29T15:20:46+00:00",
+  "decision_rationale": "Qualified web item and material Claims passed the dry-run gate and are approved for controlled BOM integration.",
+  "decision_type": "web_bom_integration_decision",
+  "dry_run_report_id": "web_bom_integration_gate_report",
+  "excluded_claim_ids": [
+    "claim_web_device_001_source_explicit_process_related"
+  ],
+  "item_claim_id": "claim_web_device_001_housing_exists",
+  "material_claim_id": "claim_web_device_001_housing_material_abs",
+  "notes": "Controlled Step 39B decision authorizes one reviewed web-derived BOM Item from qualified Claims only.",
+  "object_id": "web_bom_integration_decision_web_device_001_000001",
+  "object_type": "Review Decision",
+  "proposed_bom_item_id": "item_web_device_001_housing",
+  "reviewer": "operator",
+  "status": "decision_recorded"
+}

@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_bom_integration_application_report",
+  "audited_object_type": "Web BOM Integration Application Report",
+  "component": "web_bom_integration_applier",
+  "event": "web_bom_integration_application_check_run",
+  "object_id": "audit_web_bom_integration_application_report_check_003254",
+  "object_type": "Audit Event",
+  "ordering_information": 3254,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Controlled web BOM integration application outputs were checked.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "created_web_bom_item_count": 1,
+    "passed": true,
+    "reports": [
+      "views/web_bom_integration_application_report.json",
+      "views/web_bom_integration_application_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_bom_integration_applier"
+}

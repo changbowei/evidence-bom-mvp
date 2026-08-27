@@ -1,0 +1,39 @@
+{
+  "audited_object": "gap_test_device_001_battery_pack_material",
+  "audited_object_type": "Gap Report",
+  "component": "unknown_gap_generator",
+  "event": "gap_report_created",
+  "object_id": "audit_gap_test_device_001_battery_pack_material_gap_report_created_000016",
+  "object_type": "Audit Event",
+  "ordering_information": 16,
+  "prior_state": {
+    "object_id": "gap_test_device_001_battery_pack_material",
+    "status": "not_created"
+  },
+  "reason": "Battery pack material is not specified by the fixture Source.",
+  "resulting_state": {
+    "applicability_context": "unknown",
+    "gap_target": "item_test_device_001_battery_pack",
+    "gap_type": "missing_material",
+    "human_review_decision": null,
+    "impact": "Limits downstream use until material is resolved.",
+    "missingness_description": "Battery pack material is not specified by the fixture Source.",
+    "object_id": "gap_test_device_001_battery_pack_material",
+    "object_type": "Gap Report",
+    "related_conflict": null,
+    "related_objects": [
+      {
+        "object_id": "item_test_device_001_battery_pack",
+        "object_type": "BOM Item"
+      },
+      {
+        "object_id": "unknown_test_device_001_battery_pack_material",
+        "object_type": "Unknown Value"
+      }
+    ],
+    "related_unknown": "unknown_test_device_001_battery_pack_material",
+    "status": "open gap"
+  },
+  "status": "recorded",
+  "trigger": "unknown_gap_generator"
+}

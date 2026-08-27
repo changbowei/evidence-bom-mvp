@@ -1,0 +1,26 @@
+{
+  "audited_object": "web_v0_2_release_report",
+  "audited_object_type": "Web v0.2 Release Report",
+  "component": "web_v0_2_release_check",
+  "event": "web_v0_2_release_check_run",
+  "object_id": "audit_web_v0_2_release_check_run_001723",
+  "object_type": "Audit Event",
+  "ordering_information": 1723,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Controlled manual web-assisted v0.2 release readiness was checked without rebuilding knowledge objects.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "release_candidate": "web-assisted-v0.2",
+    "release_recommendation": "ready_to_tag_web_assisted_v0.2",
+    "reports": [
+      "views/web_v0_2_release_report.json",
+      "views/web_v0_2_release_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_v0_2_release_check"
+}

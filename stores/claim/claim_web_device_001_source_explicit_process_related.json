@@ -1,0 +1,68 @@
+{
+  "applicability": "unknown",
+  "atomicity_status": "atomic_candidate",
+  "audit_events": [
+    "audit_claim_web_device_001_source_explicit_process_related_qualified_000602",
+    "audit_claim_web_device_001_source_explicit_process_related_bom_exclusion_recorded_000782"
+  ],
+  "bom_integration_decision_required": true,
+  "bom_integration_eligible": false,
+  "bom_integration_exclusion_history": [
+    {
+      "application_id": "web_bom_integration_application_web_device_001_000001",
+      "claim_id": "claim_web_device_001_source_explicit_process_related",
+      "decided_at": "2026-07-29T15:20:52+00:00",
+      "decision_id": "web_bom_integration_decision_web_device_001_000001",
+      "excluded_from_bom_integration": true,
+      "reason": "Process-related source wording is preserved as a normal Claim only."
+    }
+  ],
+  "bom_integration_exclusion_note": "Explicitly excluded from controlled web BOM integration.",
+  "bom_integration_performed": false,
+  "claim_identity": "claim_web_device_001_source_explicit_process_related",
+  "claim_statement": "Source states source page states the housing is injection molded ABS.",
+  "claim_type": "source-explicit process-related",
+  "claim_value": "source page states the housing is injection molded ABS",
+  "confidence": null,
+  "conflict_participation": [],
+  "conversion_method": "structured_review_candidate_conversion",
+  "conversion_source": "web_claim_candidate_packet_web_device_001_000001_candidate_003",
+  "evidence_candidate_refs": [
+    "web_evidence_candidate_packet_web_device_001_000001_candidate_003"
+  ],
+  "inference_justification": null,
+  "object_id": "claim_web_device_001_source_explicit_process_related",
+  "object_type": "Claim",
+  "process_boundary_restricted": true,
+  "qualification_decision_id": "web_claim_qualification_decision_web_device_001_000001",
+  "qualification_history": [
+    {
+      "bom_integration_performed": false,
+      "claim_id": "claim_web_device_001_source_explicit_process_related",
+      "decided_at": "2026-07-28T04:44:11+00:00",
+      "decision": "qualified",
+      "decision_id": "web_claim_qualification_decision_web_device_001_000001",
+      "prior_status": "candidate",
+      "rationale": "Converted web Claims are supported by reviewed converted Evidence and captured cached Source provenance.",
+      "resulting_status": "qualified",
+      "reviewer": "operator"
+    }
+  ],
+  "qualification_rationale": "Converted web Claims are supported by reviewed converted Evidence and captured cached Source provenance.",
+  "qualification_status": "qualified",
+  "qualified_at": "2026-07-28T04:44:11+00:00",
+  "qualified_by": "operator",
+  "related_bom_items": [],
+  "review_decision_id": "web_candidate_review_decision_web_device_001_000001",
+  "risk_flags": [
+    "process_boundary"
+  ],
+  "status": "qualified",
+  "supporting_evidence": [
+    "evidence_web_device_001_housing_process_wording"
+  ],
+  "target_alignment": "target_aligned",
+  "target_field_or_relation": "source_explicit_process_related_information",
+  "target_object": "source page states the housing",
+  "web_claim_qualification_gate": "passed"
+}

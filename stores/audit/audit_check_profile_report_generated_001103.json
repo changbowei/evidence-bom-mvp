@@ -1,0 +1,23 @@
+{
+  "audited_object": "check_profile_report",
+  "audited_object_type": "Check Profile Report",
+  "component": "check_profiles",
+  "event": "check_profile_report_generated",
+  "object_id": "audit_check_profile_report_generated_001103",
+  "object_type": "Audit Event",
+  "ordering_information": 1103,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Check profile guidance report was generated for local test runtime planning.",
+  "resulting_state": {
+    "passed": true,
+    "reports": [
+      "views/check_profile_report.json",
+      "views/check_profile_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "check_profiles"
+}

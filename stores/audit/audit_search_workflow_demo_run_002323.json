@@ -1,0 +1,26 @@
+{
+  "audited_object": "search_workflow_demo_report",
+  "audited_object_type": "Search Workflow Demo Report",
+  "component": "search_workflow_cli",
+  "event": "search_workflow_demo_run",
+  "object_id": "audit_search_workflow_demo_run_002323",
+  "object_type": "Audit Event",
+  "ordering_information": 2323,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "The operator-facing local candidate-only search workflow demo was run.",
+  "resulting_state": {
+    "mode": "demo",
+    "packet_created": false,
+    "packet_id": "web_source_candidate_packet_mock_search_001",
+    "passed": true,
+    "reports": [
+      "views/search_workflow_demo_report.json",
+      "views/search_workflow_demo_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "search_workflow_cli"
+}

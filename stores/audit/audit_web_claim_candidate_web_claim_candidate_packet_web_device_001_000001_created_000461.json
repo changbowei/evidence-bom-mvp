@@ -1,0 +1,127 @@
+{
+  "audited_object": "web_claim_candidate_packet_web_device_001_000001",
+  "audited_object_type": "Candidate Lifecycle",
+  "component": "web_claim_candidate_generator",
+  "event": "web_claim_candidate_packet_created",
+  "object_id": "audit_web_claim_candidate_web_claim_candidate_packet_web_device_001_000001_created_000461",
+  "object_type": "Audit Event",
+  "ordering_information": 461,
+  "prior_state": {
+    "object_id": "web_claim_candidate_packet_web_device_001_000001",
+    "status": "not_created"
+  },
+  "reason": "Validated web Evidence Candidates were mapped into candidate-only Claim Candidate data.",
+  "resulting_state": {
+    "audit_event": "audit_web_claim_candidate_web_claim_candidate_packet_web_device_001_000001_created_000461",
+    "candidate_type": "web_claim_candidate",
+    "candidates": [
+      {
+        "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+        "candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_001",
+        "candidate_object_type": "Claim Candidate",
+        "candidate_status": "candidate",
+        "claim_required_validation": true,
+        "conversion_required": true,
+        "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+        "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+        "evidence_candidate_refs": [
+          "web_evidence_candidate_packet_web_device_001_000001_candidate_001"
+        ],
+        "evidence_object_required": true,
+        "excerpt_text": "The Web Demo Device includes a housing.",
+        "notes": "Candidate-only mapping from explicit Evidence Candidate text. This remains unconverted.",
+        "proposed_claim_statement": "housing exists as a component.",
+        "proposed_claim_type": "item_existence",
+        "proposed_claim_value": true,
+        "proposed_target_field_or_relation": "item_existence",
+        "proposed_target_object_hint": "housing",
+        "review_required": true,
+        "risk_flags": [],
+        "source_id": "source_web_device_001_manual",
+        "source_location": {
+          "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+          "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+          "line_end": 1,
+          "line_start": 1
+        },
+        "source_url": "https://example.com/web-demo-device-manual"
+      },
+      {
+        "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+        "candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_002",
+        "candidate_object_type": "Claim Candidate",
+        "candidate_status": "candidate",
+        "claim_required_validation": true,
+        "conversion_required": true,
+        "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+        "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+        "evidence_candidate_refs": [
+          "web_evidence_candidate_packet_web_device_001_000001_candidate_002"
+        ],
+        "evidence_object_required": true,
+        "excerpt_text": "The housing material is ABS.",
+        "notes": "Candidate-only mapping from explicit Evidence Candidate text. This remains unconverted.",
+        "proposed_claim_statement": "housing material is ABS.",
+        "proposed_claim_type": "material",
+        "proposed_claim_value": "ABS",
+        "proposed_target_field_or_relation": "material_name",
+        "proposed_target_object_hint": "housing",
+        "review_required": true,
+        "risk_flags": [],
+        "source_id": "source_web_device_001_manual",
+        "source_location": {
+          "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+          "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+          "line_end": 2,
+          "line_start": 2
+        },
+        "source_url": "https://example.com/web-demo-device-manual"
+      },
+      {
+        "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+        "candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_003",
+        "candidate_object_type": "Claim Candidate",
+        "candidate_status": "candidate",
+        "claim_required_validation": true,
+        "conversion_required": true,
+        "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+        "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+        "evidence_candidate_refs": [
+          "web_evidence_candidate_packet_web_device_001_000001_candidate_003"
+        ],
+        "evidence_object_required": true,
+        "excerpt_text": "The source page states the housing is injection molded ABS.",
+        "notes": "Candidate-only mapping from explicit Evidence Candidate text. This remains unconverted.",
+        "proposed_claim_statement": "Source states source page states the housing is injection molded ABS.",
+        "proposed_claim_type": "source-explicit process-related",
+        "proposed_claim_value": "source page states the housing is injection molded ABS",
+        "proposed_target_field_or_relation": "source_explicit_process_related_information",
+        "proposed_target_object_hint": "source page states the housing",
+        "review_required": true,
+        "risk_flags": [
+          "process_boundary"
+        ],
+        "source_id": "source_web_device_001_manual",
+        "source_location": {
+          "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+          "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+          "line_end": 3,
+          "line_start": 3
+        },
+        "source_url": "https://example.com/web-demo-device-manual"
+      }
+    ],
+    "current_state": "candidate_generated",
+    "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+    "lifecycle_target": "claim_candidate",
+    "object_id": "web_claim_candidate_packet_web_device_001_000001",
+    "object_type": "Candidate Lifecycle",
+    "previous_state": "web_evidence_candidate_packet_validated",
+    "provider": "deterministic_local_claim_candidate_mapper",
+    "resulting_state": "claim_candidate_packet_available",
+    "status": "candidate_generated",
+    "transition_reason": "Validated web Evidence Candidates were mapped into candidate-only Claim Candidate structures."
+  },
+  "status": "recorded",
+  "trigger": "web_claim_candidate_generator"
+}

@@ -1,0 +1,25 @@
+{
+  "audited_object": "fixture_suite_report",
+  "audited_object_type": "Fixture Suite Report",
+  "component": "fixture_suite_runner",
+  "event": "fixture_suite_run",
+  "object_id": "audit_fixture_suite_run_001462",
+  "object_type": "Audit Event",
+  "ordering_information": 1462,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Fixture suite validated fixture packets and current full fixture closure.",
+  "resulting_state": {
+    "blocking_issue_count": 1,
+    "fixture_count": 5,
+    "passed": false,
+    "reports": [
+      "views/fixture_suite_report.json",
+      "views/fixture_suite_report.md"
+    ],
+    "status": "failed"
+  },
+  "status": "recorded",
+  "trigger": "fixture_suite_runner"
+}

@@ -1,0 +1,20 @@
+{
+  "artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+  "cache_status": "cached",
+  "candidate_id": "web_source_candidate_web_device_001_manual",
+  "candidate_packet_id": "web_source_candidate_packet_web_device_001",
+  "capture_method": "manual_file_import",
+  "captured_at": "2026-07-27T20:45:16+00:00",
+  "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+  "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+  "content_type_hint": "text/plain",
+  "evidence_status": "not_evidence",
+  "extraction_status": "not_extracted",
+  "input_file_path": "fixtures/web_device_001_candidate_conversion/saved_webpage.txt",
+  "notes": "Manual local file cache capture. Cached source content is not Evidence.",
+  "object_type": "Web Cache Artifact",
+  "provenance_status": "captured",
+  "source_id": "source_web_device_001_manual",
+  "source_title": "Web Demo Device Manual",
+  "source_url": "https://example.com/web-demo-device-manual"
+}

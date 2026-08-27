@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "cache_status": "cached",
+      "evidence_status": "not_evidence",
+      "extraction_status": "not_extracted",
+      "passed": true,
+      "provenance_status": "captured",
+      "source_id": "source_web_device_001_manual"
+    }
+  ],
+  "blocking_issues": [],
+  "cache_artifact_count": 1,
+  "cached_source_count": 1,
+  "cached_sources": [
+    {
+      "cache_status": "cached",
+      "evidence_eligible": true,
+      "latest_cache_artifact": "web_cache_artifact_source_web_device_001_manual_000001",
+      "passed": true,
+      "provenance_status": "captured",
+      "source_id": "source_web_device_001_manual"
+    }
+  ],
+  "evidence_eligible_count": 1,
+  "invalid_cache_count": 0,
+  "limitations": [
+    "Cached web content is captured Source content, not Evidence.",
+    "Step 30 does not extract text, create Evidence, create Claims, or integrate BOM Items.",
+    "Web Sources remain not evidence eligible until a later qualification step explicitly allows it."
+  ],
+  "next_recommended_step": "Codex Step 31 - Web Source Qualification Workflow",
+  "passed": true,
+  "status": "passed",
+  "violations": [],
+  "warnings": []
+}

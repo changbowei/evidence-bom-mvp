@@ -1,0 +1,2 @@
+Source A states: The cover material is ABS.
+Source B states: The cover material is polycarbonate.

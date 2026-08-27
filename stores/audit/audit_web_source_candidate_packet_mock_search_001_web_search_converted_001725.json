@@ -1,0 +1,81 @@
+{
+  "audited_object": "web_source_candidate_packet_mock_search_001",
+  "audited_object_type": "Candidate Lifecycle",
+  "component": "web_search_result_adapter",
+  "event": "mock_search_results_converted_to_web_source_candidates",
+  "object_id": "audit_web_source_candidate_packet_mock_search_001_web_search_converted_001725",
+  "object_type": "Audit Event",
+  "ordering_information": 1725,
+  "prior_state": {
+    "object_id": "web_source_candidate_packet_mock_search_001",
+    "status": "not_created"
+  },
+  "reason": "Local mock search result metadata was converted into candidate-only Web Source Candidates.",
+  "resulting_state": {
+    "audit_event": "audit_web_source_candidate_packet_mock_search_001_web_search_converted_001725",
+    "candidate_type": "web_source_candidate",
+    "candidates": [
+      {
+        "applicability_hint": "unknown",
+        "audit_required": true,
+        "authority_hint": "unknown",
+        "cache_required": true,
+        "candidate_id": "web_source_candidate_packet_mock_search_001_candidate_001",
+        "candidate_object_type": "Web Source Candidate",
+        "candidate_status": "candidate",
+        "discovered_at": "2026-08-05T02:37:21+00:00",
+        "discovery_method": "mock_search_result_adapter",
+        "evidence_status": "not_evidence",
+        "notes": "Created from local mock search result metadata. URL and snippet are not Evidence.",
+        "proposed_source_type": "webpage",
+        "qualification_required": true,
+        "result_snippet": "The Web Demo Device includes a housing.",
+        "result_title": "Web Demo Device Manual",
+        "result_url": "https://example.com/web-demo-device-manual",
+        "risk_flags": [
+          "mock_search_result"
+        ],
+        "search_query": "web demo device housing material",
+        "search_result_candidate_id": "mock_result_001",
+        "source_status": "not_source",
+        "target_device_context": "web demo device"
+      },
+      {
+        "applicability_hint": "unknown",
+        "audit_required": true,
+        "authority_hint": "unknown",
+        "cache_required": true,
+        "candidate_id": "web_source_candidate_packet_mock_search_001_candidate_002",
+        "candidate_object_type": "Web Source Candidate",
+        "candidate_status": "candidate",
+        "discovered_at": "2026-08-05T02:37:21+00:00",
+        "discovery_method": "mock_search_result_adapter",
+        "evidence_status": "not_evidence",
+        "notes": "Created from local mock search result metadata. URL and snippet are not Evidence.",
+        "proposed_source_type": "webpage",
+        "qualification_required": true,
+        "result_snippet": "The housing material is ABS.",
+        "result_title": "Web Demo Device Materials Page",
+        "result_url": "https://example.com/web-demo-device-materials",
+        "risk_flags": [
+          "mock_search_result"
+        ],
+        "search_query": "web demo device housing material",
+        "search_result_candidate_id": "mock_result_002",
+        "source_status": "not_source",
+        "target_device_context": "web demo device"
+      }
+    ],
+    "current_state": "candidate_intake",
+    "lifecycle_target": "web_source_candidate",
+    "object_id": "web_source_candidate_packet_mock_search_001",
+    "object_type": "Candidate Lifecycle",
+    "previous_state": "none",
+    "provider": "mock_search_result_adapter",
+    "resulting_state": "candidate_intake",
+    "status": "candidate_intake",
+    "transition_reason": "Local mock search results converted into Web Source Candidates for later qualification and caching."
+  },
+  "status": "recorded",
+  "trigger": "web_search_result_adapter"
+}

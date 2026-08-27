@@ -1,0 +1,26 @@
+{
+  "object_type": "Mock Search Result Payload",
+  "search_query": "web demo device housing material",
+  "target_device_context": "web demo device",
+  "search_provider": "mock_local_file",
+  "live_search": false,
+  "network_access": false,
+  "results": [
+    {
+      "result_id": "mock_result_001",
+      "result_title": "Web Demo Device Manual",
+      "result_url": "https://example.com/web-demo-device-manual",
+      "result_snippet": "The Web Demo Device includes a housing.",
+      "rank": 1,
+      "source_type_hint": "webpage"
+    },
+    {
+      "result_id": "mock_result_002",
+      "result_title": "Web Demo Device Materials Page",
+      "result_url": "https://example.com/web-demo-device-materials",
+      "result_snippet": "The housing material is ABS.",
+      "rank": 2,
+      "source_type_hint": "webpage"
+    }
+  ]
+}

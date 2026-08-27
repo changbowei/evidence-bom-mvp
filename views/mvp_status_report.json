@@ -1,0 +1,141 @@
+{
+  "blocking_issues": [],
+  "core_checks": [
+    {
+      "check_name": "fixture_suite",
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "multi_fixture_e2e_suite",
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "mvp_closure",
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "audit_replay",
+      "message": "Check passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "policy_validator",
+      "message": "Policy validator passed.",
+      "passed": true,
+      "status": "passed",
+      "violation_count": 0
+    },
+    {
+      "check_name": "validation_runner",
+      "message": "Validation runner passed.",
+      "passed": true,
+      "rule_count": 12,
+      "status": "passed",
+      "violation_count": 0
+    }
+  ],
+  "current_phase": "Codex Step 58B+59 \u2014 Live Search Readiness Gate and Disabled Provider Adapter Skeleton",
+  "fixture_count": 7,
+  "fixtures": [
+    "test_device_001",
+    "test_device_002_material_known",
+    "test_device_003_process_boundary",
+    "test_device_004_material_conflict",
+    "test_device_005_bad_source_exclusion",
+    "web_device_001_candidate_conversion",
+    "web_search_mock_001"
+  ],
+  "limitations": [
+    "Core checks summarize the current MVP state and do not make official BOM completeness claims.",
+    "Fixture readiness is expected to remain ready_with_limitations.",
+    "Toolkit checks do not directly create Source, Evidence, Claim, BOM, Unknown, Gap, Conflict, or Review objects."
+  ],
+  "next_recommended_step": "Codex Step 26 - MVP Release Tag / AI Provider Planning Decision",
+  "passed": true,
+  "report_index": {
+    "available_count": 14,
+    "missing_count": 0,
+    "report_count": 14,
+    "reports": [
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/readiness_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/audit_replay_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/expected_checks_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/fixture_suite_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/multi_fixture_e2e_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "report",
+        "path": "views/mvp_closure_report.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/evidence_bom_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/source_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/evidence_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/claim_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/bom_item_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/material_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/conflict_view.md"
+      },
+      {
+        "exists": true,
+        "kind": "view",
+        "path": "views/unknown_gap_view.md"
+      }
+    ]
+  },
+  "status": "passed",
+  "warnings": []
+}

@@ -1,0 +1,165 @@
+{
+  "blocking_issues": [],
+  "limitations": [
+    "Check profiles organize local validation but do not replace release checks.",
+    "Fast checks intentionally skip full replay and suite orchestration.",
+    "Audit events remain append-only and are never compacted by this module."
+  ],
+  "next_recommended_step": "Codex Step 43 - Disabled-by-default Web Fetch Adapter Planning",
+  "passed": true,
+  "profiles": [
+    {
+      "latest_status": "passed",
+      "passed": true,
+      "profile": "fast",
+      "relative_runtime": "short"
+    },
+    {
+      "latest_status": "available",
+      "passed": true,
+      "profile": "web",
+      "relative_runtime": "medium"
+    },
+    {
+      "latest_status": "available",
+      "passed": true,
+      "profile": "acceptance",
+      "relative_runtime": "medium"
+    },
+    {
+      "latest_status": "available",
+      "passed": true,
+      "profile": "release",
+      "relative_runtime": "long"
+    },
+    {
+      "latest_status": "available",
+      "passed": true,
+      "profile": "runtime-summary",
+      "relative_runtime": "short"
+    }
+  ],
+  "recommended_daily_profile": "fast",
+  "recommended_release_profile": "release",
+  "recommended_step_acceptance_profile": "acceptance",
+  "runtime_estimate": {
+    "controlled_web_fixture_report": {
+      "available": true,
+      "passed": true,
+      "status": "passed"
+    },
+    "profiles": [
+      {
+        "audit_behavior": "does not call full replay or suite orchestration",
+        "intended_use": "daily local edits and targeted debugging",
+        "profile": "fast",
+        "relative_runtime": "short"
+      },
+      {
+        "audit_behavior": "called web checkers may append report audit events",
+        "intended_use": "web-assisted candidate pipeline changes",
+        "profile": "web",
+        "relative_runtime": "medium"
+      },
+      {
+        "audit_behavior": "delegates to web and release readiness checks without full discovery",
+        "intended_use": "step acceptance after targeted tests",
+        "profile": "acceptance",
+        "relative_runtime": "medium"
+      },
+      {
+        "audit_behavior": "delegates to release-grade checks that may append audit events",
+        "intended_use": "step acceptance and release-style closure",
+        "profile": "release",
+        "relative_runtime": "long"
+      },
+      {
+        "audit_behavior": "inspection-only when run directly",
+        "intended_use": "runtime visibility and audit inventory",
+        "profile": "runtime-summary",
+        "relative_runtime": "short"
+      }
+    ],
+    "report_index": {
+      "available_count": 14,
+      "missing_count": 0,
+      "report_count": 14,
+      "reports": [
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/readiness_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/audit_replay_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/expected_checks_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/fixture_suite_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/multi_fixture_e2e_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "report",
+          "path": "views/mvp_closure_report.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/evidence_bom_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/source_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/evidence_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/claim_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/bom_item_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/material_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/conflict_view.md"
+        },
+        {
+          "exists": true,
+          "kind": "view",
+          "path": "views/unknown_gap_view.md"
+        }
+      ]
+    }
+  },
+  "status": "passed",
+  "warnings": [
+    "Generated reports may refresh when profile checks delegate to existing checkers."
+  ]
+}

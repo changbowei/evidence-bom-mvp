@@ -1,0 +1,71 @@
+{
+  "blocked_live_search_check": {
+    "allowed": false,
+    "bom_created_count": 0,
+    "claim_created_count": 0,
+    "evidence_created_count": 0,
+    "live_search_enabled": false,
+    "network_access_allowed": false,
+    "passed": false,
+    "reason": "live search is disabled by default",
+    "request_id": "live_search_request_blocked_000001",
+    "request_valid": true,
+    "search_result_candidate_count": 0,
+    "source_object_created_count": 0,
+    "status": "blocked",
+    "violations": [],
+    "web_source_candidate_packet_created": false
+  },
+  "blocking_issues": [],
+  "bom_created_count": 0,
+  "boundary_checks": [
+    {
+      "check_name": "live_search_disabled_boundary",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "config/live_search_adapter_config.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "blocked_live_search_execution",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts/live_search_adapter.py",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_delegation_candidate_only",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts/web_search_result_adapter.py",
+      "status": "passed"
+    }
+  ],
+  "claim_created_count": 0,
+  "evidence_created_count": 0,
+  "limitations": [
+    "Step 49 does not implement live search or provider connectivity.",
+    "The live-shaped request is an in-memory blocked boundary object only.",
+    "Mock mode delegates local JSON to candidate-only Web Source Candidate intake."
+  ],
+  "live_mode_allowed": false,
+  "live_search_enabled": false,
+  "mock_delegation_available": true,
+  "mock_mode_allowed": true,
+  "network_access_allowed": false,
+  "next_recommended_step": "Codex Step 50 - Search Workflow CLI Demo or Live Search Enablement Risk Review",
+  "passed": true,
+  "provider_clients_enabled": false,
+  "runtime_checks": [
+    {
+      "check_name": "no_live_search_network_or_provider_runtime",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "source_object_created_count": 0,
+  "status": "passed",
+  "warnings": []
+}

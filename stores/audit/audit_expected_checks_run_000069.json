@@ -1,0 +1,25 @@
+{
+  "audited_object": "expected_checks_report",
+  "audited_object_type": "Expected Checks Report",
+  "component": "expected_checks_runner",
+  "event": "expected_checks_run",
+  "object_id": "audit_expected_checks_run_000069",
+  "object_type": "Audit Event",
+  "ordering_information": 69,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Expected checks were run for the fixture.",
+  "resulting_state": {
+    "failure_count": 0,
+    "fixture_id": "test_device_001",
+    "passed": true,
+    "reports": [
+      "views/expected_checks_report.json",
+      "views/expected_checks_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "expected_checks_runner"
+}

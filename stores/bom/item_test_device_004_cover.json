@@ -1,0 +1,97 @@
+{
+  "applicability": "unknown",
+  "audit_references": [],
+  "bom_item_identity": "item_test_device_004_cover",
+  "candidate_lifecycle": [],
+  "conflict_links": [
+    "conflict_test_device_004_cover_material"
+  ],
+  "derivation_mode": "claim_integrated",
+  "gap_links": [
+    "gap_test_device_004_cover_material_conflict"
+  ],
+  "human_review_decisions": [],
+  "item_name": "cover",
+  "item_role": "enclosure_component",
+  "material_claims": [
+    "claim_test_device_004_cover_material_abs",
+    "claim_test_device_004_cover_material_polycarbonate"
+  ],
+  "material_evidence": [
+    "evidence_test_device_004_cover_material_abs",
+    "evidence_test_device_004_cover_material_polycarbonate"
+  ],
+  "material_field_group": {
+    "coating_surface_finish": {
+      "status": "unknown",
+      "unknown_reason": "conflicting"
+    },
+    "material_applicability": "unknown",
+    "material_category": {
+      "status": "unknown",
+      "unknown_reason": "conflicting"
+    },
+    "material_claims": [
+      "claim_test_device_004_cover_material_abs",
+      "claim_test_device_004_cover_material_polycarbonate"
+    ],
+    "material_composition": {
+      "status": "unknown",
+      "unknown_reason": "conflicting"
+    },
+    "material_confidence": null,
+    "material_conflicts": [
+      "conflict_test_device_004_cover_material"
+    ],
+    "material_evidence": [
+      "evidence_test_device_004_cover_material_abs",
+      "evidence_test_device_004_cover_material_polycarbonate"
+    ],
+    "material_gaps": [
+      "gap_test_device_004_cover_material_conflict"
+    ],
+    "material_grade": {
+      "status": "unknown",
+      "unknown_reason": "conflicting"
+    },
+    "material_name": {
+      "candidate_values": [
+        "ABS",
+        "polycarbonate"
+      ],
+      "conflict": "conflict_test_device_004_cover_material",
+      "status": "conflicting"
+    },
+    "material_review": [],
+    "material_status": "material_conflict",
+    "material_unknown": {
+      "affected_fields": [
+        "material_name"
+      ],
+      "status": "open unknown",
+      "unknown_reason": "conflicting",
+      "unknown_target": "material field group"
+    }
+  },
+  "material_review": [],
+  "material_unknown": {
+    "affected_fields": [
+      "material_name"
+    ],
+    "status": "open unknown",
+    "unknown_reason": "conflicting",
+    "unknown_target": "material field group"
+  },
+  "object_id": "item_test_device_004_cover",
+  "object_type": "BOM Item",
+  "parent_item": null,
+  "quantity": null,
+  "status": "candidate",
+  "structural_type": "Component",
+  "supporting_claims": [
+    "claim_test_device_004_cover_exists"
+  ],
+  "unknown_values": [
+    "unknown_test_device_004_cover_material_conflict"
+  ]
+}

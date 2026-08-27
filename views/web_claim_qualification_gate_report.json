@@ -1,0 +1,22 @@
+{
+  "blocking_issues": [],
+  "bom_integration_eligible_count": 2,
+  "bom_integration_performed_count": 0,
+  "bom_item_created_count": 1,
+  "invalid_claim_count": 0,
+  "limitations": [
+    "Qualified web Claims are not automatically integrated into BOM Items.",
+    "BOM integration remains deferred to Step 39.",
+    "Process-related web Claims may qualify only as normal source-explicit Claims."
+  ],
+  "next_recommended_step": "Codex Step 39 - Web-derived BOM Integration Gate",
+  "passed": true,
+  "process_boundary_restricted_count": 1,
+  "qualification_application_count": 1,
+  "qualification_decision_count": 1,
+  "qualified_web_claim_count": 3,
+  "status": "passed",
+  "violations": [],
+  "warnings": [],
+  "web_claim_count": 3
+}

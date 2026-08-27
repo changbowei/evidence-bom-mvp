@@ -1,0 +1,32 @@
+{
+  "audited_object": "evidence_test_device_001_battery_pack",
+  "audited_object_type": "Evidence",
+  "component": "evidence_creator",
+  "event": "evidence_created",
+  "object_id": "audit_evidence_test_device_001_battery_pack_evidence_created_000011",
+  "object_type": "Audit Event",
+  "ordering_information": 11,
+  "prior_state": {
+    "object_id": "evidence_test_device_001_battery_pack",
+    "status": "not_created"
+  },
+  "reason": "Evidence object created from extracted artifact.",
+  "resulting_state": {
+    "applicability_context": "unknown",
+    "content": "The test device includes a battery pack.",
+    "directness": "direct",
+    "evidence_identity": "evidence_test_device_001_battery_pack",
+    "extracted_artifact_id": "artifact_source_test_device_001_manual_000001",
+    "modality": "text",
+    "object_id": "evidence_test_device_001_battery_pack",
+    "object_type": "Evidence",
+    "quality": "clear",
+    "source_id": "source_test_device_001_manual",
+    "source_location": "manual_excerpt.txt lines 1-1",
+    "source_reference": "sources/source_test_device_001_manual.txt",
+    "status": "candidate",
+    "supported_claims": []
+  },
+  "status": "recorded",
+  "trigger": "evidence_creator"
+}

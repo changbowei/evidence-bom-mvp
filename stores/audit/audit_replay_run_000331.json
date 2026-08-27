@@ -1,0 +1,26 @@
+{
+  "audited_object": "audit_replay_report",
+  "audited_object_type": "Audit Replay Report",
+  "component": "audit_replay",
+  "event": "audit_replay_run",
+  "object_id": "audit_replay_run_000331",
+  "object_type": "Audit Event",
+  "ordering_information": 331,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Audit Replay report generated from Audit Events and current stores.",
+  "resulting_state": {
+    "audit_event_count": 330,
+    "passed": true,
+    "reconstructed_object_count": 58,
+    "reports": [
+      "views/audit_replay_report.json",
+      "views/audit_replay_report.md"
+    ],
+    "status": "passed",
+    "violation_count": 0
+  },
+  "status": "recorded",
+  "trigger": "audit_replay"
+}

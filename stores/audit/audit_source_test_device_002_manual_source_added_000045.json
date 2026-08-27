@@ -1,0 +1,30 @@
+{
+  "audited_object": "source_test_device_002_manual",
+  "audited_object_type": "Source",
+  "component": "source_registry",
+  "event": "source_added",
+  "object_id": "audit_source_test_device_002_manual_source_added_000045",
+  "object_type": "Audit Event",
+  "ordering_information": 45,
+  "prior_state": {
+    "status": "not_registered"
+  },
+  "reason": "Source registered manually.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "file_reference": "sources/source_test_device_002_manual.txt",
+    "object_id": "source_test_device_002_manual",
+    "object_type": "Source",
+    "original_file_reference": "fixtures/test_device_002_material_known/sources/manual_excerpt.txt",
+    "qualification_reason": "",
+    "source_context": "manual excerpt",
+    "source_identity": "source_test_device_002_manual",
+    "source_origin": "fixture",
+    "source_quality_note": "Controlled fixture excerpt for known material.",
+    "source_type": "manual",
+    "status": "candidate",
+    "target_device_context": "test device"
+  },
+  "status": "recorded",
+  "trigger": "source_registry"
+}

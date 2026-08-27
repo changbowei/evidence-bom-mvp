@@ -1,0 +1,364 @@
+{
+  "blocking_issues": [],
+  "boundary_checks": [
+    {
+      "check_name": "converted_claim_not_auto_qualified",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "converted_claim_requires_evidence",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "review_decision_required",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "application_valid",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "qualification_rationale_required",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "converted_claim_auto_qualified",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "unreviewed_candidates_qualify",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "qualified_claim_not_auto_bom",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_candidate_to_bom",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_evidence_to_bom",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_unqualified_claim_to_bom",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "qualified_claims_required",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "views_not_truth",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "qualified_claim_auto_bom",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_to_bom_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "evidence_to_bom_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "unqualified_claim_to_bom_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "material_conflicts_preserve_claims",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "unknown_gap_explicit",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_material_grade_inference",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "material_field_group_required",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "silent_material_conflict_resolution",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "material_conflicts_resolved_silently",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "grade_inference_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_process_choice",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "process_claim_normal",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_process_mapping",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_global_score",
+      "message": "Required planning boundary language is present.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "process_choice_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    },
+    {
+      "check_name": "score_allowed",
+      "message": "Disallowed shortcut language is absent.",
+      "passed": true,
+      "path": "docs/web_*",
+      "status": "passed"
+    }
+  ],
+  "documentation_checks": [
+    {
+      "check_name": "doc:docs/web_claim_qualification_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_claim_qualification_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_bom_integration_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_bom_integration_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_material_handling_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_material_handling_plan.md",
+      "status": "passed"
+    },
+    {
+      "check_name": "doc:docs/web_process_boundary_plan.md",
+      "message": "Required planning document exists.",
+      "passed": true,
+      "path": "docs/web_process_boundary_plan.md",
+      "status": "passed"
+    }
+  ],
+  "existing_pipeline_checks": [
+    {
+      "check_name": "web_v0_2_planning_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_v0_2_planning_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_candidate_intake_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_source_candidate_intake_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_registry_adapter_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_source_registry_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_cache_provenance_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_cache_provenance_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_source_qualification_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_source_qualification_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_evidence_candidate_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_evidence_candidate_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_claim_candidate_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_claim_candidate_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_candidate_review_planning_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_candidate_review_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_candidate_review_application_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_candidate_review_application_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_claim_qualification_gate_check",
+      "message": "Existing web pipeline report passed.",
+      "passed": true,
+      "path": "views/web_claim_qualification_gate_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "policy_validator",
+      "message": "Policy validator passed.",
+      "passed": true,
+      "path": "stores/views/scripts",
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "message": "Validation runner passed.",
+      "passed": true,
+      "path": "stores/views",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Step 36 is planning only and does not qualify web-derived Claims.",
+    "Step 36 does not create or integrate BOM Items.",
+    "Future web integration must preserve explicit material uncertainty and process boundaries."
+  ],
+  "next_recommended_step": "Codex Step 37 - Controlled Web Candidate Conversion Fixture",
+  "passed": true,
+  "planning_stage": "web_claim_qualification_and_bom_integration",
+  "runtime_checks": [
+    {
+      "check_name": "no_runtime_network_or_provider",
+      "message": "No runtime web or provider markers found.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_web_derived_bom_objects",
+      "message": "No web-derived BOM objects exist.",
+      "passed": true,
+      "path": "stores/bom",
+      "status": "passed"
+    },
+    {
+      "check_name": "web_claim_qualification_gate_state",
+      "message": "Web-derived qualified Claims are gate-controlled when present.",
+      "passed": true,
+      "path": "stores/claim",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "warnings": []
+}

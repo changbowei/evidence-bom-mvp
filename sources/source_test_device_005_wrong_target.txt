@@ -1,0 +1,2 @@
+This manual describes a different device.
+The accessory charger is not part of the target test device.

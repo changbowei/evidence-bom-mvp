@@ -1,0 +1,27 @@
+{
+  "audited_object": "test_device_004_material_conflict_end_to_end",
+  "audited_object_type": "End-to-End Fixture Run",
+  "component": "run_test_device_004_material_conflict",
+  "event": "test_device_004_material_conflict_run",
+  "object_id": "audit_test_device_004_material_conflict_run_000126",
+  "object_type": "Audit Event",
+  "ordering_information": 126,
+  "prior_state": {
+    "fixture_run": "not_recorded"
+  },
+  "reason": "Controlled material-conflict fixture sequence executed.",
+  "resulting_state": {
+    "abs_claim_id": "claim_test_device_004_cover_material_abs",
+    "bom_item_id": "item_test_device_004_cover",
+    "conflict_id": "conflict_test_device_004_cover_material",
+    "expected_checks_passed": true,
+    "fixture_id": "test_device_004_material_conflict",
+    "gap_id": "gap_test_device_004_cover_material_conflict",
+    "polycarbonate_claim_id": "claim_test_device_004_cover_material_polycarbonate",
+    "source_a_id": "source_test_device_004_material_a",
+    "source_b_id": "source_test_device_004_material_b",
+    "unknown_id": "unknown_test_device_004_cover_material_conflict"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_004_material_conflict"
+}

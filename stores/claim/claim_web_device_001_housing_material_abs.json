@@ -1,0 +1,72 @@
+{
+  "applicability": "unknown",
+  "atomicity_status": "atomic_candidate",
+  "audit_events": [
+    "audit_claim_web_device_001_housing_material_abs_qualified_000601",
+    "audit_claim_web_device_001_housing_material_abs_bom_metadata_updated_000781"
+  ],
+  "bom_integration_application_id": "web_bom_integration_application_web_device_001_000001",
+  "bom_integration_decision_id": "web_bom_integration_decision_web_device_001_000001",
+  "bom_integration_decision_required": true,
+  "bom_integration_eligible": true,
+  "bom_integration_history": [
+    {
+      "application_id": "web_bom_integration_application_web_device_001_000001",
+      "claim_id": "claim_web_device_001_housing_material_abs",
+      "decided_at": "2026-07-29T15:20:52+00:00",
+      "decision_id": "web_bom_integration_decision_web_device_001_000001",
+      "integration_performed": true,
+      "resulting_bom_item": "item_web_device_001_housing"
+    }
+  ],
+  "bom_integration_performed": true,
+  "claim_identity": "claim_web_device_001_housing_material_abs",
+  "claim_statement": "housing material is ABS.",
+  "claim_type": "material",
+  "claim_value": "ABS",
+  "confidence": null,
+  "conflict_participation": [],
+  "conversion_method": "structured_review_candidate_conversion",
+  "conversion_source": "web_claim_candidate_packet_web_device_001_000001_candidate_002",
+  "evidence_candidate_refs": [
+    "web_evidence_candidate_packet_web_device_001_000001_candidate_002"
+  ],
+  "inference_justification": null,
+  "integrated_bom_items": [
+    "item_web_device_001_housing"
+  ],
+  "object_id": "claim_web_device_001_housing_material_abs",
+  "object_type": "Claim",
+  "process_boundary_restricted": false,
+  "qualification_decision_id": "web_claim_qualification_decision_web_device_001_000001",
+  "qualification_history": [
+    {
+      "bom_integration_performed": false,
+      "claim_id": "claim_web_device_001_housing_material_abs",
+      "decided_at": "2026-07-28T04:44:11+00:00",
+      "decision": "qualified",
+      "decision_id": "web_claim_qualification_decision_web_device_001_000001",
+      "prior_status": "candidate",
+      "rationale": "Converted web Claims are supported by reviewed converted Evidence and captured cached Source provenance.",
+      "resulting_status": "qualified",
+      "reviewer": "operator"
+    }
+  ],
+  "qualification_rationale": "Converted web Claims are supported by reviewed converted Evidence and captured cached Source provenance.",
+  "qualification_status": "qualified",
+  "qualified_at": "2026-07-28T04:44:11+00:00",
+  "qualified_by": "operator",
+  "related_bom_items": [
+    "item_web_device_001_housing"
+  ],
+  "review_decision_id": "web_candidate_review_decision_web_device_001_000001",
+  "risk_flags": [],
+  "status": "qualified",
+  "supporting_evidence": [
+    "evidence_web_device_001_housing_material_abs"
+  ],
+  "target_alignment": "target_aligned",
+  "target_field_or_relation": "material_name",
+  "target_object": "housing",
+  "web_claim_qualification_gate": "passed"
+}

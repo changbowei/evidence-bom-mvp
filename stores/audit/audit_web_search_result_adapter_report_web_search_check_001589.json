@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_search_result_adapter_report",
+  "audited_object_type": "Web Search Result Adapter Report",
+  "component": "web_search_result_adapter",
+  "event": "web_search_result_adapter_check_run",
+  "object_id": "audit_web_search_result_adapter_report_web_search_check_001589",
+  "object_type": "Audit Event",
+  "ordering_information": 1589,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Mock search result adapter boundaries were checked without live search or network access.",
+  "resulting_state": {
+    "live_search_enabled": false,
+    "network_access_allowed": false,
+    "passed": true,
+    "reports": [
+      "views/web_search_result_adapter_report.json",
+      "views/web_search_result_adapter_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_search_result_adapter"
+}

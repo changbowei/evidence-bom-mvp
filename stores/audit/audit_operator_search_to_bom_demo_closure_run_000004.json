@@ -1,0 +1,20 @@
+{
+  "audited_object": "operator_search_to_bom_demo_report",
+  "audited_object_type": "Operator Search-to-BOM Demo Report",
+  "component": "run_operator_search_to_bom_demo",
+  "event": "operator_search_to_bom_demo_closure_run",
+  "object_id": "audit_operator_search_to_bom_demo_closure_run_000004",
+  "object_type": "Audit Event",
+  "ordering_information": 3192,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "The isolated operator-guided mock search-to-BOM workflow closure was checked.",
+  "resulting_state": {
+    "created_bom_item_count": 1,
+    "demo_id": "operator_search_to_bom_demo_001",
+    "status": "failed"
+  },
+  "status": "recorded",
+  "trigger": "run_operator_search_to_bom_demo"
+}

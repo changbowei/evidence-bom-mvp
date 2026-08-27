@@ -1,0 +1,22 @@
+{
+  "affected_field_or_relation": "material_name",
+  "confidence": null,
+  "human_review_decision": null,
+  "object_id": "unknown_test_device_004_cover_material_conflict",
+  "object_type": "Unknown Value",
+  "related_conflict": "conflict_test_device_004_cover_material",
+  "related_gap": "gap_test_device_004_cover_material_conflict",
+  "related_objects": [
+    {
+      "object_id": "item_test_device_004_cover",
+      "object_type": "BOM Item"
+    },
+    {
+      "object_id": "conflict_test_device_004_cover_material",
+      "object_type": "Conflict"
+    }
+  ],
+  "status": "open unknown",
+  "unknown_reason": "conflicting",
+  "unknown_target": "item_test_device_004_cover"
+}

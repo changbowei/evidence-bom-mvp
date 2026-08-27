@@ -1,0 +1,34 @@
+{
+  "audited_object": "unknown_test_device_001_battery_pack_material",
+  "audited_object_type": "Unknown Value",
+  "component": "unknown_gap_generator",
+  "event": "unknown_value_created",
+  "object_id": "audit_unknown_test_device_001_battery_pack_material_unknown_value_created_000015",
+  "object_type": "Audit Event",
+  "ordering_information": 15,
+  "prior_state": {
+    "object_id": "unknown_test_device_001_battery_pack_material",
+    "status": "not_created"
+  },
+  "reason": "not found",
+  "resulting_state": {
+    "affected_field_or_relation": "material_name",
+    "confidence": null,
+    "human_review_decision": null,
+    "object_id": "unknown_test_device_001_battery_pack_material",
+    "object_type": "Unknown Value",
+    "related_conflict": null,
+    "related_gap": null,
+    "related_objects": [
+      {
+        "object_id": "item_test_device_001_battery_pack",
+        "object_type": "BOM Item"
+      }
+    ],
+    "status": "open unknown",
+    "unknown_reason": "not found",
+    "unknown_target": "item_test_device_001_battery_pack"
+  },
+  "status": "recorded",
+  "trigger": "unknown_gap_generator"
+}

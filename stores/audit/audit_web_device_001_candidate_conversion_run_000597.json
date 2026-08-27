@@ -1,0 +1,26 @@
+{
+  "audited_object": "web_device_001_candidate_conversion",
+  "audited_object_type": "Web Candidate Conversion Fixture Run",
+  "component": "run_web_device_001_candidate_conversion",
+  "event": "web_device_001_candidate_conversion_run",
+  "object_id": "audit_web_device_001_candidate_conversion_run_000597",
+  "object_type": "Audit Event",
+  "ordering_information": 597,
+  "prior_state": {
+    "fixture_run": "not_recorded_in_this_run"
+  },
+  "reason": "Controlled local web candidate fixture was run through reviewed Evidence and Claim conversion without BOM integration.",
+  "resulting_state": {
+    "converted_claim_count": 3,
+    "converted_evidence_count": 3,
+    "passed": true,
+    "reports": [
+      "views/web_device_001_candidate_conversion_report.json",
+      "views/web_device_001_candidate_conversion_report.md"
+    ],
+    "status": "passed",
+    "web_bom_object_count": 0
+  },
+  "status": "recorded",
+  "trigger": "run_web_device_001_candidate_conversion"
+}

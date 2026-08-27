@@ -1,0 +1,92 @@
+{
+  "audit_event": "audit_web_evidence_candidate_web_evidence_candidate_packet_web_device_001_000001_created_000460",
+  "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+  "candidate_type": "web_evidence_candidate",
+  "candidates": [
+    {
+      "applicability_context": "unknown",
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+      "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+      "conversion_required": true,
+      "directness": "source_excerpt",
+      "evidence_required_validation": true,
+      "excerpt_text": "The Web Demo Device includes a housing.",
+      "modality": "text",
+      "notes": "Verbatim cached Source excerpt selected by deterministic local matching. Candidate is not Evidence.",
+      "quality": "candidate_unreviewed",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 1,
+        "line_start": 1
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "applicability_context": "unknown",
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+      "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+      "conversion_required": true,
+      "directness": "source_excerpt",
+      "evidence_required_validation": true,
+      "excerpt_text": "The housing material is ABS.",
+      "modality": "text",
+      "notes": "Verbatim cached Source excerpt selected by deterministic local matching. Candidate is not Evidence.",
+      "quality": "candidate_unreviewed",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 2,
+        "line_start": 2
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "applicability_context": "unknown",
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+      "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+      "conversion_required": true,
+      "directness": "source_excerpt",
+      "evidence_required_validation": true,
+      "excerpt_text": "The source page states the housing is injection molded ABS.",
+      "modality": "text",
+      "notes": "Verbatim cached Source excerpt selected by deterministic local matching. Candidate is not Evidence.",
+      "quality": "candidate_unreviewed",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 3,
+        "line_start": 3
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    }
+  ],
+  "current_state": "candidate_extracted",
+  "lifecycle_target": "evidence_candidate",
+  "object_id": "web_evidence_candidate_packet_web_device_001_000001",
+  "object_type": "Candidate Lifecycle",
+  "previous_state": "qualified_cached_source",
+  "provider": "deterministic_local_extractor",
+  "resulting_state": "candidate_extracted",
+  "source_id": "source_web_device_001_manual",
+  "status": "candidate_extracted",
+  "transition_reason": "Qualified cached web Source produced verbatim Evidence Candidate excerpts for later validation and conversion."
+}

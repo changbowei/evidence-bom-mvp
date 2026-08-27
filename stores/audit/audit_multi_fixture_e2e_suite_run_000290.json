@@ -1,0 +1,25 @@
+{
+  "audited_object": "multi_fixture_e2e_report",
+  "audited_object_type": "Multi-fixture E2E Report",
+  "component": "multi_fixture_e2e_suite",
+  "event": "multi_fixture_e2e_suite_run",
+  "object_id": "audit_multi_fixture_e2e_suite_run_000290",
+  "object_type": "Audit Event",
+  "ordering_information": 290,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Multi-fixture E2E suite closure verified current fixture states.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "fixture_count": 5,
+    "passed": true,
+    "reports": [
+      "views/multi_fixture_e2e_report.json",
+      "views/multi_fixture_e2e_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "multi_fixture_e2e_suite"
+}

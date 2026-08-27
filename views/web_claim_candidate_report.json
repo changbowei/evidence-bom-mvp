@@ -1,0 +1,27 @@
+{
+  "blocking_issues": [],
+  "candidate_count": 3,
+  "invalid_candidate_count": 0,
+  "limitations": [
+    "Claim Candidate packets are not Claim objects.",
+    "Evidence Candidate references are not Evidence object support.",
+    "Step 33 does not create Evidence, Claims, BOM Items, extracted artifacts, or review objects."
+  ],
+  "next_recommended_step": "Codex Step 34 - Structured Review and Candidate Conversion Planning",
+  "packet_count": 1,
+  "packets": [
+    {
+      "candidate_count": 3,
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "object_id": "web_claim_candidate_packet_web_device_001_000001",
+      "passed": true,
+      "status": "candidate_generated"
+    }
+  ],
+  "passed": true,
+  "process_related_candidate_count": 1,
+  "status": "passed",
+  "valid_candidate_count": 3,
+  "violations": [],
+  "warnings": []
+}

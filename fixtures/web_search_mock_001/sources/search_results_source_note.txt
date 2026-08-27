@@ -1,0 +1,4 @@
+Local mock search result payload support note.
+
+The fixture search_results.json file is manually supplied local test metadata.
+It was not fetched from a search engine and must not be treated as Evidence.

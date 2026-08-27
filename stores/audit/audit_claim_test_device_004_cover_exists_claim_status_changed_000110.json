@@ -1,0 +1,54 @@
+{
+  "audited_object": "claim_test_device_004_cover_exists",
+  "audited_object_type": "Claim",
+  "component": "claim_creator",
+  "event": "claim_status_changed",
+  "object_id": "audit_claim_test_device_004_cover_exists_claim_status_changed_000110",
+  "object_type": "Audit Event",
+  "ordering_information": 110,
+  "prior_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_004_cover_exists",
+    "claim_statement": "The test device includes a cover.",
+    "claim_type": "item_existence",
+    "claim_value": "cover",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_004_cover_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_test_device_004_cover_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "test_device_004_material_conflict"
+  },
+  "reason": "Controlled fixture Evidence directly supports the Claim.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_test_device_004_cover_exists",
+    "claim_statement": "The test device includes a cover.",
+    "claim_type": "item_existence",
+    "claim_value": "cover",
+    "confidence": "supported by controlled fixture excerpt",
+    "conflict_participation": [],
+    "inference_justification": null,
+    "object_id": "claim_test_device_004_cover_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "status": "qualified",
+    "supporting_evidence": [
+      "evidence_test_device_004_cover_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "test_device_004_material_conflict"
+  },
+  "status": "recorded",
+  "trigger": "claim_creator"
+}

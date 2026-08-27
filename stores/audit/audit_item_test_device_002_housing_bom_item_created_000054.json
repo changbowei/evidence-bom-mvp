@@ -1,0 +1,65 @@
+{
+  "audited_object": "item_test_device_002_housing",
+  "audited_object_type": "BOM Item",
+  "component": "bom_integrator",
+  "event": "bom_item_created",
+  "object_id": "audit_item_test_device_002_housing_bom_item_created_000054",
+  "object_type": "Audit Event",
+  "ordering_information": 54,
+  "prior_state": {
+    "object_id": "item_test_device_002_housing",
+    "status": "not_created"
+  },
+  "reason": "BOM Item created from supporting Claims.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "audit_references": [],
+    "bom_item_identity": "item_test_device_002_housing",
+    "candidate_lifecycle": [],
+    "conflict_links": [],
+    "derivation_mode": "claim_integrated",
+    "gap_links": [],
+    "human_review_decisions": [],
+    "item_name": "housing",
+    "item_role": "enclosure_component",
+    "material_field_group": {
+      "coating_surface_finish": {
+        "status": "unknown",
+        "unknown_reason": "not yet evaluated"
+      },
+      "material_category": {
+        "status": "unknown",
+        "unknown_reason": "not yet evaluated"
+      },
+      "material_composition": {
+        "status": "unknown",
+        "unknown_reason": "not yet evaluated"
+      },
+      "material_grade": {
+        "status": "unknown",
+        "unknown_reason": "not yet evaluated"
+      },
+      "material_name": {
+        "status": "unknown",
+        "unknown_reason": "not yet evaluated"
+      }
+    },
+    "material_unknown": {
+      "status": "open unknown",
+      "unknown_reason": "not yet evaluated",
+      "unknown_target": "material field group"
+    },
+    "object_id": "item_test_device_002_housing",
+    "object_type": "BOM Item",
+    "parent_item": null,
+    "quantity": null,
+    "status": "candidate",
+    "structural_type": "Component",
+    "supporting_claims": [
+      "claim_test_device_002_housing_exists"
+    ],
+    "unknown_values": []
+  },
+  "status": "recorded",
+  "trigger": "bom_integrator"
+}

@@ -1,0 +1,32 @@
+{
+  "audited_object": "source_test_device_005_wrong_target",
+  "audited_object_type": "Source",
+  "component": "text_extractor",
+  "event": "text_extraction_blocked",
+  "object_id": "audit_source_test_device_005_wrong_target_text_extraction_blocked_000148",
+  "object_type": "Audit Event",
+  "ordering_information": 148,
+  "prior_state": {
+    "applicability": "wrong-target",
+    "file_reference": "sources/source_test_device_005_wrong_target.txt",
+    "object_id": "source_test_device_005_wrong_target",
+    "object_type": "Source",
+    "original_file_reference": "fixtures/test_device_005_bad_source_exclusion/sources/manual_excerpt.txt",
+    "qualification_reason": "Wrong-target Source describes a different device and is excluded.",
+    "source_context": "manual excerpt",
+    "source_identity": "source_test_device_005_wrong_target",
+    "source_origin": "fixture",
+    "source_quality_note": "Excluded wrong-target Source; not eligible for Evidence production.",
+    "source_type": "manual",
+    "status": "excluded",
+    "target_device_context": "test device"
+  },
+  "reason": "Source is not qualified or limited for extraction.",
+  "resulting_state": {
+    "extraction_status": "blocked",
+    "source_id": "source_test_device_005_wrong_target",
+    "source_status": "excluded"
+  },
+  "status": "recorded",
+  "trigger": "text_extractor"
+}

@@ -1,0 +1,27 @@
+{
+  "audited_object": "artifact_source_test_device_002_manual_000002",
+  "audited_object_type": "Extracted Artifact",
+  "component": "text_extractor",
+  "event": "text_extraction_created",
+  "object_id": "audit_artifact_source_test_device_002_manual_000002_text_extraction_created_000047",
+  "object_type": "Audit Event",
+  "ordering_information": 47,
+  "prior_state": {
+    "artifact_id": "artifact_source_test_device_002_manual_000002",
+    "extraction_status": "not_created"
+  },
+  "reason": "Text-like source copied to extracted text artifact.",
+  "resulting_state": {
+    "artifact_id": "artifact_source_test_device_002_manual_000002",
+    "artifact_type": "extracted_text",
+    "content_file": "extracted/artifact_source_test_device_002_manual_000002.txt",
+    "created_from_source_status": "qualified",
+    "extraction_status": "succeeded",
+    "limitation": "",
+    "modality": "text",
+    "source_id": "source_test_device_002_manual",
+    "source_reference": "sources/source_test_device_002_manual.txt"
+  },
+  "status": "recorded",
+  "trigger": "text_extractor"
+}

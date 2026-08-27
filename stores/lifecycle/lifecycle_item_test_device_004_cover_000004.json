@@ -1,0 +1,14 @@
+{
+  "audit_event": "audit_item_test_device_004_cover_bom_item_created_000119",
+  "current_state": "candidate",
+  "lifecycle_target": "item_test_device_004_cover",
+  "object_id": "lifecycle_item_test_device_004_cover_000004",
+  "object_type": "Candidate Lifecycle",
+  "previous_state": "not_created",
+  "resulting_state": "candidate",
+  "status": "recorded",
+  "transition_reason": "BOM Item created from supporting Claims.",
+  "triggering_claims": [
+    "claim_test_device_004_cover_exists"
+  ]
+}

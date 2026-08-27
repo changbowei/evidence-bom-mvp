@@ -1,0 +1,777 @@
+{
+  "adapter_checks": [
+    {
+      "check_name": "adapter_report_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_report_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_live_search_disabled",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_network_access_disabled",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_no_source_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_no_evidence_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_no_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_no_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    }
+  ],
+  "baseline_checks": [
+    {
+      "check_name": "baseline_checks_skipped",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "include_baseline=false",
+      "status": "passed"
+    }
+  ],
+  "blocking_issues": [],
+  "bom_created_count": 0,
+  "candidate_packet_checks": [
+    {
+      "check_name": "candidate_packet_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_object_type",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_candidate_type",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_provider",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_status",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_validator_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_truth",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_no_boundary_terms",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_object_type:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_qualification_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_cache_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_audit_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_object_type:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_qualification_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_cache_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_audit_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    }
+  ],
+  "claim_created_count": 0,
+  "closure_checks": [
+    {
+      "check_name": "closure_report_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "closure_report_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "closure_no_source_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "closure_no_evidence_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "closure_no_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "closure_no_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_demo_closure_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_search_payload_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_object_type",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_live_search_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_network_access_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_search_query_present",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_target_context_present",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_results_non_empty",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_adapter_validation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_title_present:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_url_present:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_snippet_present:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_not_evidence:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "snippet_not_evidence:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "url_not_evidence:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_title_present:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_url_present:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_snippet_present:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "result_not_evidence:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "snippet_not_evidence:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "url_not_evidence:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json:results[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_result_candidates_built",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_type",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_candidate_type",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_provider",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_status",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_validator_passed",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_truth",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_claim_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_packet_not_bom_creation",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_object_type:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_qualification_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_cache_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_audit_required:1",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[1]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_object_type:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_qualification_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_cache_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "candidate_audit_required:2",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/lifecycle/web_source_candidate_packet_mock_search_001.json:candidates[2]",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_contains_no_boundary_terms",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_not_source_object",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_not_evidence_object",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_not_claim_object",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_not_bom_object",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "packet_no_downstream_creation_claim",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "/home/eastrolinux/evidence-bom-mvp/stores/lifecycle/web_source_candidate_packet_mock_search_001.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_source",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/source",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/evidence",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_claim",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/claim",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_bom",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/bom",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_conflict",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/conflict",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_unknown_gap",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/unknown_gap",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_review",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/review",
+      "status": "passed"
+    },
+    {
+      "check_name": "live_search_enabled_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "network_access_allowed_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_live_search_runtime_markers",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "downstream_object_checks": [
+    {
+      "check_name": "no_mock_search_objects_in_source",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/source",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_evidence",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/evidence",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_claim",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/claim",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_bom",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/bom",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_conflict",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/conflict",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_unknown_gap",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/unknown_gap",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_mock_search_objects_in_review",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "stores/review",
+      "status": "passed"
+    }
+  ],
+  "evidence_created_count": 0,
+  "fixture_checks": [
+    {
+      "check_name": "mock_search_fixture_exists",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "mock_search_payload_validates",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_live_search_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "payload_network_access_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "search_result_candidates_present",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "fixtures/web_search_mock_001/search_results.json",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Step 47 verifies the local mock search candidate baseline only.",
+    "Search results, snippets, and URLs are not Evidence.",
+    "Mock search output remains a Web Source Candidate packet only.",
+    "Source registration, cache/provenance, qualification, review, conversion, Claim qualification, and BOM integration remain separate."
+  ],
+  "next_recommended_step": "Manual tag web-search-mock-v0.2.1 or Codex Step 48 - Disabled-by-default Live Search Adapter Planning",
+  "passed": true,
+  "release_candidate": "web-search-mock-v0.2.1",
+  "release_recommendation": "ready_to_tag_web_search_mock_v0.2.1",
+  "runtime_disabled_checks": [
+    {
+      "check_name": "adapter_live_search_enabled_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "adapter_network_access_allowed_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_search_result_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetch_live_fetch_enabled_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_fetch_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "fetch_network_access_allowed_false",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "views/web_fetch_adapter_report.json",
+      "status": "passed"
+    },
+    {
+      "check_name": "no_live_search_runtime_markers",
+      "message": "Check passed.",
+      "passed": true,
+      "path": "scripts",
+      "status": "passed"
+    }
+  ],
+  "search_result_candidate_count": 2,
+  "source_object_created_count": 0,
+  "status": "passed",
+  "warnings": [],
+  "web_source_candidate_count": 2
+}

@@ -1,0 +1,477 @@
+{
+  "audit_replay_status": {
+    "audit_event_count": 3414,
+    "passed": true,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "blocking_issues": [],
+  "boundary_status": {
+    "affected_paths": [],
+    "blocking_issues": [],
+    "passed": true,
+    "process_boundary_outputs_absent": true,
+    "score_shortcut_absent": true,
+    "status": "passed",
+    "unknown_fields_explicit": true,
+    "view_truth_authority_absent": true
+  },
+  "fixture_count": 5,
+  "fixture_suite_status": {
+    "blocking_issue_count": 0,
+    "fixture_count": 7,
+    "passed": true,
+    "status": "passed"
+  },
+  "fixtures": [
+    "test_device_001",
+    "test_device_002_material_known",
+    "test_device_003_process_boundary",
+    "test_device_004_material_conflict",
+    "test_device_005_bad_source_exclusion"
+  ],
+  "limitations": [
+    "All fixture readiness statuses are expected to remain ready_with_limitations.",
+    "Fixtures are controlled regression packets, not complete gold BOMs.",
+    "The suite verifies existing deterministic E2E behavior and does not create final BOM truth."
+  ],
+  "next_recommended_step": "Codex Step 25 - MVP Documentation / CLI Usability Consolidation",
+  "passed": true,
+  "per_fixture_results": [
+    {
+      "audit_replay_status": {
+        "audit_event_count": 3414,
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "blocking_issues": [],
+      "expected_checks_status": {
+        "expected_check_count": 14,
+        "failure_count": 0,
+        "negative_check_count": 7,
+        "passed": true,
+        "status": "passed"
+      },
+      "fixture_id": "test_device_001",
+      "fixture_specific_checks": [
+        {
+          "check_name": "fixture_001_bom_item_exists",
+          "message": "BOM Item exists.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_001_battery_pack.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_001_material_unknown",
+          "message": "Material Unknown is explicit.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_001_battery_pack.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_001_material_gap",
+          "message": "Material Gap exists.",
+          "passed": true,
+          "path": "stores/unknown_gap/gap_test_device_001_battery_pack_material.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_001_unknown_object",
+          "message": "Material Unknown object exists.",
+          "passed": true,
+          "path": "stores/unknown_gap/unknown_test_device_001_battery_pack_material.json",
+          "status": "passed"
+        }
+      ],
+      "mode": "verified_existing",
+      "passed": true,
+      "policy_status": {
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0,
+        "violation_paths": []
+      },
+      "readiness_status": {
+        "blocking_reason_count": 0,
+        "limitation_count": 1,
+        "passed": true,
+        "status": "ready_with_limitations"
+      },
+      "runner_status": null,
+      "status": "passed",
+      "validation_status": {
+        "passed": true,
+        "rule_count": 12,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "warnings": []
+    },
+    {
+      "audit_replay_status": {
+        "audit_event_count": 3414,
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "blocking_issues": [],
+      "expected_checks_status": {
+        "expected_check_count": 14,
+        "failure_count": 0,
+        "negative_check_count": 10,
+        "passed": true,
+        "status": "passed"
+      },
+      "fixture_id": "test_device_002_material_known",
+      "fixture_specific_checks": [
+        {
+          "check_name": "fixture_002_bom_item_exists",
+          "message": "BOM Item exists.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_002_housing.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_002_material_name",
+          "message": "Material name is source-supported ABS.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_002_housing.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_002_material_claim_support",
+          "message": "Material has Claim support.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_002_housing.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_002_material_evidence_support",
+          "message": "Material has Evidence support.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_002_housing.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_002_no_grade_inference",
+          "message": "Material grade is not inferred.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_002_housing.json",
+          "status": "passed"
+        }
+      ],
+      "mode": "verified_existing",
+      "passed": true,
+      "policy_status": {
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0,
+        "violation_paths": []
+      },
+      "readiness_status": {
+        "blocking_reason_count": 0,
+        "limitation_count": 1,
+        "passed": true,
+        "status": "ready_with_limitations"
+      },
+      "runner_status": null,
+      "status": "passed",
+      "validation_status": {
+        "passed": true,
+        "rule_count": 12,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "warnings": []
+    },
+    {
+      "audit_replay_status": {
+        "audit_event_count": 3414,
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "blocking_issues": [],
+      "expected_checks_status": {
+        "expected_check_count": 16,
+        "failure_count": 0,
+        "negative_check_count": 20,
+        "passed": true,
+        "status": "passed"
+      },
+      "fixture_id": "test_device_003_process_boundary",
+      "fixture_specific_checks": [
+        {
+          "check_name": "fixture_003_process_claim_exists",
+          "message": "Source-explicit process-related Claim exists.",
+          "passed": true,
+          "path": "stores/claim/claim_test_device_003_source_explicit_process_related.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_003_process_claim_qualified",
+          "message": "Source-explicit process-related Claim is qualified.",
+          "passed": true,
+          "path": "stores/claim/claim_test_device_003_source_explicit_process_related.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_003_bom_item_exists",
+          "message": "BOM Item exists.",
+          "passed": true,
+          "path": "stores/bom/item_test_device_003_housing.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_003_boundary_outputs_absent",
+          "message": "Boundary policy outputs are absent.",
+          "passed": true,
+          "path": "stores/views",
+          "status": "passed"
+        }
+      ],
+      "mode": "verified_existing",
+      "passed": true,
+      "policy_status": {
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0,
+        "violation_paths": []
+      },
+      "readiness_status": {
+        "blocking_reason_count": 0,
+        "limitation_count": 1,
+        "passed": true,
+        "status": "ready_with_limitations"
+      },
+      "runner_status": null,
+      "status": "passed",
+      "validation_status": {
+        "passed": true,
+        "rule_count": 12,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "warnings": []
+    },
+    {
+      "audit_replay_status": {
+        "audit_event_count": 3414,
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "blocking_issues": [],
+      "expected_checks_status": {
+        "expected_check_count": 22,
+        "failure_count": 0,
+        "negative_check_count": 14,
+        "passed": true,
+        "status": "passed"
+      },
+      "fixture_id": "test_device_004_material_conflict",
+      "fixture_specific_checks": [
+        {
+          "check_name": "fixture_004_conflict_exists",
+          "message": "Conflict object exists.",
+          "passed": true,
+          "path": "stores/conflict/conflict_test_device_004_cover_material.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_004_abs_claim_preserved",
+          "message": "ABS material Claim is preserved.",
+          "passed": true,
+          "path": "stores/claim/claim_test_device_004_cover_material_abs.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_004_pc_claim_preserved",
+          "message": "Polycarbonate material Claim is preserved.",
+          "passed": true,
+          "path": "stores/claim/claim_test_device_004_cover_material_polycarbonate.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_004_no_preferred_material",
+          "message": "No preferred material Claim is selected by default.",
+          "passed": true,
+          "path": "stores/conflict/conflict_test_device_004_cover_material.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_004_unknown_exists",
+          "message": "Material Unknown exists for conflict.",
+          "passed": true,
+          "path": "stores/unknown_gap/unknown_test_device_004_cover_material_conflict.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_004_gap_exists",
+          "message": "Material Gap exists for conflict.",
+          "passed": true,
+          "path": "stores/unknown_gap/gap_test_device_004_cover_material_conflict.json",
+          "status": "passed"
+        }
+      ],
+      "mode": "verified_existing",
+      "passed": true,
+      "policy_status": {
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0,
+        "violation_paths": []
+      },
+      "readiness_status": {
+        "blocking_reason_count": 0,
+        "limitation_count": 1,
+        "passed": true,
+        "status": "ready_with_limitations"
+      },
+      "runner_status": null,
+      "status": "passed",
+      "validation_status": {
+        "passed": true,
+        "rule_count": 12,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "warnings": []
+    },
+    {
+      "audit_replay_status": {
+        "audit_event_count": 3414,
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "blocking_issues": [],
+      "expected_checks_status": {
+        "expected_check_count": 7,
+        "failure_count": 0,
+        "negative_check_count": 8,
+        "passed": true,
+        "status": "passed"
+      },
+      "fixture_id": "test_device_005_bad_source_exclusion",
+      "fixture_specific_checks": [
+        {
+          "check_name": "fixture_005_source_exists",
+          "message": "Excluded Source exists.",
+          "passed": true,
+          "path": "stores/source/source_test_device_005_wrong_target.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_005_source_excluded",
+          "message": "Source is excluded.",
+          "passed": true,
+          "path": "stores/source/source_test_device_005_wrong_target.json",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_005_no_evidence",
+          "message": "No fixture 005 Evidence exists.",
+          "passed": true,
+          "path": "stores/evidence",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_005_no_claim",
+          "message": "No fixture 005 Claim exists.",
+          "passed": true,
+          "path": "stores/claim",
+          "status": "passed"
+        },
+        {
+          "check_name": "fixture_005_no_bom_item",
+          "message": "No fixture 005 BOM Item exists.",
+          "passed": true,
+          "path": "stores/bom",
+          "status": "passed"
+        }
+      ],
+      "mode": "verified_existing",
+      "passed": true,
+      "policy_status": {
+        "passed": true,
+        "status": "passed",
+        "violation_count": 0,
+        "violation_paths": []
+      },
+      "readiness_status": {
+        "blocking_reason_count": 0,
+        "limitation_count": 1,
+        "passed": true,
+        "status": "ready_with_limitations"
+      },
+      "runner_status": null,
+      "status": "passed",
+      "validation_status": {
+        "passed": true,
+        "rule_count": 12,
+        "status": "passed",
+        "violation_count": 0
+      },
+      "warnings": []
+    }
+  ],
+  "policy_status": {
+    "passed": true,
+    "status": "passed",
+    "violation_count": 0,
+    "violation_paths": []
+  },
+  "status": "passed",
+  "suite_level_checks": [
+    {
+      "check_name": "fixture_suite_runner",
+      "message": "Fixture packet suite passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "test_device_001_closure",
+      "message": "Current full fixture closure passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "audit_replay",
+      "message": "Audit Replay passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "policy_validator",
+      "message": "Policy validator passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "validation_runner",
+      "message": "Validation runner passed.",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "check_name": "boundary_status",
+      "message": "Suite boundary checks passed.",
+      "passed": true,
+      "status": "passed"
+    }
+  ],
+  "test_device_001_closure_status": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "status": "passed"
+  },
+  "validation_status": {
+    "passed": true,
+    "rule_count": 12,
+    "status": "passed",
+    "violation_count": 0
+  },
+  "warnings": []
+}

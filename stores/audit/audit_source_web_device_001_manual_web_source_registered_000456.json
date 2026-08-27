@@ -1,0 +1,50 @@
+{
+  "audited_object": "source_web_device_001_manual",
+  "audited_object_type": "Source",
+  "component": "web_source_registry_adapter",
+  "event": "web_source_registered_from_candidate",
+  "object_id": "audit_source_web_device_001_manual_web_source_registered_000456",
+  "object_type": "Audit Event",
+  "ordering_information": 456,
+  "prior_state": {
+    "object_id": "source_web_device_001_manual",
+    "status": "not_registered"
+  },
+  "reason": "Validated Web Source Candidate was registered as a non-evidence Source pending cache and qualification.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "applicability_hint": "unknown",
+    "audit_events": [
+      "audit_source_web_device_001_manual_web_source_registered_000456"
+    ],
+    "authority_hint": "unknown",
+    "cache_status": "not_cached",
+    "candidate_id": "web_source_candidate_web_device_001_manual",
+    "candidate_packet_id": "web_source_candidate_packet_web_device_001",
+    "discovery_snippet": "The Web Demo Device includes a housing and states housing material.",
+    "evidence_eligible": false,
+    "extraction_status": "not_extracted",
+    "file_reference": "sources/source_web_device_001_manual.txt",
+    "notes": "Controlled local fixture metadata. URL and snippet are not evidence.",
+    "object_id": "source_web_device_001_manual",
+    "object_type": "Source",
+    "original_file_reference": "",
+    "qualification_reason": "",
+    "qualification_status": "pending",
+    "risk_flags": [],
+    "search_query": "web demo device housing material",
+    "source_context": "registered web source metadata only; body not fetched",
+    "source_id": "source_web_device_001_manual",
+    "source_identity": "source_web_device_001_manual",
+    "source_origin": "web_source_candidate",
+    "source_quality_note": "Registered from Web Source Candidate; cache and qualification pending.",
+    "source_title": "Web Demo Device Manual",
+    "source_type": "webpage",
+    "source_url": "https://example.com/web-demo-device-manual",
+    "status": "candidate",
+    "target_device_context": "Web Demo Device",
+    "web_registration_boundary": "registered_source_pending_cache_and_qualification"
+  },
+  "status": "recorded",
+  "trigger": "web_source_registry_adapter"
+}

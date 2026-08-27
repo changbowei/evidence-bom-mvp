@@ -1,0 +1,62 @@
+{
+  "actual_web_bom_object_count": 1,
+  "blocking_issues": [],
+  "bom_eligible_claim_count": 2,
+  "bom_integration_performed_count": 2,
+  "claim_bom_integration_performed_count": 2,
+  "direct_evidence_to_bom_violation_count": 0,
+  "dry_run_bom_item_plan_count": 1,
+  "dry_run_bom_item_plans": [
+    {
+      "bom_integration_performed": false,
+      "bom_item_created": false,
+      "dry_run_only": true,
+      "excluded_claims": [
+        "claim_web_device_001_source_explicit_process_related"
+      ],
+      "notes": "Dry-run only; no BOM Item is written.",
+      "proposed_bom_item_id": "item_web_device_001_housing",
+      "proposed_item_name": "housing",
+      "proposed_item_role": "enclosure_component",
+      "proposed_material_field_group": {
+        "dry_run_only": true,
+        "material_applicability": "unknown",
+        "material_claims": [
+          "claim_web_device_001_housing_material_abs"
+        ],
+        "material_composition": "unknown",
+        "material_evidence": [
+          "evidence_web_device_001_housing_material_abs"
+        ],
+        "material_grade": "unknown",
+        "material_name": "ABS",
+        "material_status": "material_known"
+      },
+      "proposed_supporting_claims": [
+        "claim_web_device_001_housing_exists"
+      ]
+    }
+  ],
+  "excluded_claims": [
+    {
+      "boundary_preserved": true,
+      "claim_id": "claim_web_device_001_source_explicit_process_related",
+      "claim_type": "source-explicit process-related",
+      "eligible": false,
+      "reason": "process boundary restricted",
+      "target_object": "source page states the housing"
+    }
+  ],
+  "limitations": [
+    "Step 39A is dry-run only and does not create BOM Items.",
+    "Qualified web Claims are evaluated for future integration only.",
+    "Actual web-derived BOM integration is deferred to Step 39B."
+  ],
+  "material_conflict_detected_count": 0,
+  "next_recommended_step": "Codex Step 39B - Controlled Web BOM Integration Fixture",
+  "passed": true,
+  "process_boundary_restricted_count": 1,
+  "qualified_web_claim_count": 3,
+  "status": "passed",
+  "warnings": []
+}

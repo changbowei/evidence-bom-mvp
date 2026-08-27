@@ -1,0 +1,25 @@
+{
+  "audited_object": "mvp_closure_report",
+  "audited_object_type": "MVP Closure Report",
+  "component": "mvp_closure_check",
+  "event": "mvp_closure_check_run",
+  "object_id": "audit_mvp_closure_check_run_000342",
+  "object_type": "Audit Event",
+  "ordering_information": 342,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "MVP closure check inspected fixture state and reports.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "passed": true,
+    "reports": [
+      "views/mvp_closure_report.json",
+      "views/mvp_closure_report.md"
+    ],
+    "status": "passed",
+    "warning_count": 0
+  },
+  "status": "recorded",
+  "trigger": "mvp_closure_check"
+}

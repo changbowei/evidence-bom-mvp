@@ -1,0 +1,31 @@
+{
+  "blocking_issues": [],
+  "bom_integration_allowed_count": 0,
+  "candidate_pairing_count": 3,
+  "claim_candidate_packet_count": 1,
+  "conversion_allowed_count": 0,
+  "evidence_candidate_packet_count": 1,
+  "limitations": [
+    "Review Packets are planning records and do not convert candidates.",
+    "Evidence Candidate and Claim Candidate packets remain candidate-only.",
+    "Step 34 does not create Evidence, Claims, BOM Items, extracted artifacts, Conflicts, Unknown Values, or Gap Reports."
+  ],
+  "next_recommended_step": "Codex Step 35 - Structured Review Decision Application for Web Candidates",
+  "passed": true,
+  "pending_review_count": 1,
+  "process_boundary_review_count": 1,
+  "review_packet_count": 1,
+  "review_packets": [
+    {
+      "bom_integration_allowed": false,
+      "candidate_pairing_count": 3,
+      "conversion_allowed": false,
+      "object_id": "web_candidate_review_packet_web_device_001_000001",
+      "passed": true,
+      "status": "pending_review"
+    }
+  ],
+  "status": "passed",
+  "violations": [],
+  "warnings": []
+}

@@ -1,0 +1,5 @@
+Registered web source metadata stub.
+Web content has not been fetched.
+URL and snippet are not Evidence.
+cache_status: not_cached
+This stub preserves registration metadata only.

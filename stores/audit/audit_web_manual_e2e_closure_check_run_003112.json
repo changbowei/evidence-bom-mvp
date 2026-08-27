@@ -1,0 +1,25 @@
+{
+  "audited_object": "web_manual_e2e_closure_report",
+  "audited_object_type": "Web Manual E2E Closure Report",
+  "component": "web_manual_e2e_closure",
+  "event": "web_manual_e2e_closure_check_run",
+  "object_id": "audit_web_manual_e2e_closure_check_run_003112",
+  "object_type": "Audit Event",
+  "ordering_information": 3112,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Manual web-assisted E2E path was checked without rebuilding knowledge objects.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "fixture_id": "web_device_001_candidate_conversion",
+    "passed": true,
+    "reports": [
+      "views/web_manual_e2e_closure_report.json",
+      "views/web_manual_e2e_closure_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_manual_e2e_closure"
+}

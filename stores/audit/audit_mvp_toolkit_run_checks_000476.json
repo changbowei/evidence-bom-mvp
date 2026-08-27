@@ -1,0 +1,25 @@
+{
+  "audited_object": "mvp_status_report",
+  "audited_object_type": "MVP Status Report",
+  "component": "mvp_toolkit",
+  "event": "mvp_toolkit_run_checks",
+  "object_id": "audit_mvp_toolkit_run_checks_000476",
+  "object_type": "Audit Event",
+  "ordering_information": 476,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "MVP toolkit ran existing checks and wrote a local status report.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "fixture_count": 6,
+    "passed": true,
+    "reports": [
+      "views/mvp_status_report.json",
+      "views/mvp_status_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "mvp_toolkit"
+}

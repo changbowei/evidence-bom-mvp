@@ -1,0 +1,16 @@
+{
+  "applicability_context": "unknown",
+  "content": "The housing material is ABS.",
+  "directness": "direct",
+  "evidence_identity": "evidence_test_device_002_housing_material_abs",
+  "extracted_artifact_id": "artifact_source_test_device_002_manual_000002",
+  "modality": "text",
+  "object_id": "evidence_test_device_002_housing_material_abs",
+  "object_type": "Evidence",
+  "quality": "clear",
+  "source_id": "source_test_device_002_manual",
+  "source_location": "manual_excerpt.txt lines 2-2",
+  "source_reference": "sources/source_test_device_002_manual.txt",
+  "status": "candidate",
+  "supported_claims": []
+}

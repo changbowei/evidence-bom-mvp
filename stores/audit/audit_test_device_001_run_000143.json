@@ -1,0 +1,25 @@
+{
+  "audited_object": "test_device_001_end_to_end",
+  "audited_object_type": "End-to-End Fixture Run",
+  "component": "run_test_device_001",
+  "event": "test_device_001_run",
+  "object_id": "audit_test_device_001_run_000143",
+  "object_type": "Audit Event",
+  "ordering_information": 143,
+  "prior_state": {
+    "fixture_run": "not_recorded"
+  },
+  "reason": "Controlled end-to-end fixture sequence executed.",
+  "resulting_state": {
+    "bom_item_id": "item_test_device_001_battery_pack",
+    "claim_id": "claim_test_device_001_battery_pack_exists",
+    "evidence_id": "evidence_test_device_001_battery_pack",
+    "expected_checks_passed": true,
+    "fixture_id": "test_device_001",
+    "gap_id": "gap_test_device_001_battery_pack_material",
+    "source_id": "source_test_device_001_manual",
+    "unknown_id": "unknown_test_device_001_battery_pack_material"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_001"
+}

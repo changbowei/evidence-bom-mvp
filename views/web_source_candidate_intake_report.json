@@ -1,0 +1,31 @@
+{
+  "blocking_issues": [],
+  "candidate_count": 3,
+  "invalid_candidate_count": 0,
+  "limitations": [
+    "Candidate intake records proposed web sources only.",
+    "No page fetching, Source registration, Evidence creation, Claim creation, or BOM integration happens in this step.",
+    "Qualification and cache capture remain required before any downstream use."
+  ],
+  "next_recommended_step": "Codex Step 29 - Manual URL Import and Web Source Registry Adapter",
+  "packet_count": 2,
+  "packets": [
+    {
+      "candidate_count": 2,
+      "packet_id": "web_source_candidate_packet_mock_search_001",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "candidate_count": 1,
+      "packet_id": "web_source_candidate_packet_web_device_001",
+      "passed": true,
+      "status": "passed"
+    }
+  ],
+  "passed": true,
+  "status": "passed",
+  "valid_candidate_count": 3,
+  "violations": [],
+  "warnings": []
+}

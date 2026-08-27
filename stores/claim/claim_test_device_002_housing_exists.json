@@ -1,0 +1,21 @@
+{
+  "applicability": "unknown",
+  "atomicity_status": "atomic_candidate",
+  "claim_identity": "claim_test_device_002_housing_exists",
+  "claim_statement": "The test device includes a housing.",
+  "claim_type": "item_existence",
+  "claim_value": "housing",
+  "confidence": "supported by controlled fixture excerpt",
+  "conflict_participation": [],
+  "inference_justification": null,
+  "object_id": "claim_test_device_002_housing_exists",
+  "object_type": "Claim",
+  "related_bom_items": [],
+  "status": "qualified",
+  "supporting_evidence": [
+    "evidence_test_device_002_housing_exists"
+  ],
+  "target_alignment": "target_aligned",
+  "target_field_or_relation": "item_existence",
+  "target_object": "test_device_002_material_known"
+}

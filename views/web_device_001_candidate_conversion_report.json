@@ -1,0 +1,37 @@
+{
+  "blocking_issues": [],
+  "bom_integration_performed": false,
+  "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+  "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+  "claim_qualification_performed": false,
+  "converted_claim_count": 3,
+  "converted_claim_objects": [
+    "claim_web_device_001_housing_exists",
+    "claim_web_device_001_housing_material_abs",
+    "claim_web_device_001_source_explicit_process_related"
+  ],
+  "converted_evidence_count": 3,
+  "converted_evidence_objects": [
+    "evidence_web_device_001_housing_exists",
+    "evidence_web_device_001_housing_material_abs",
+    "evidence_web_device_001_housing_process_wording"
+  ],
+  "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+  "fixture_id": "web_device_001_candidate_conversion",
+  "limitations": [
+    "This controlled fixture uses local saved web content and performs no fetching.",
+    "Converted web Claims remain candidate status and are not BOM-ready.",
+    "BOM integration for web-derived Claims remains deferred."
+  ],
+  "next_recommended_step": "Codex Step 38 - Web-derived Claim Qualification Gate",
+  "passed": true,
+  "process_boundary_preserved": true,
+  "qualified_claim_count": 3,
+  "review_application_id": "web_candidate_review_application_web_device_001_000001",
+  "review_decision_id": "web_candidate_review_decision_web_device_001_000001",
+  "review_packet_id": "web_candidate_review_packet_web_device_001_000001",
+  "source_id": "source_web_device_001_manual",
+  "status": "passed",
+  "warnings": [],
+  "web_bom_object_count": 1
+}

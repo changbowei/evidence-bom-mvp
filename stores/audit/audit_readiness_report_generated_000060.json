@@ -1,0 +1,25 @@
+{
+  "audited_object": "readiness_report",
+  "audited_object_type": "Readiness Report",
+  "component": "readiness_reporter",
+  "event": "readiness_report_generated",
+  "object_id": "audit_readiness_report_generated_000060",
+  "object_type": "Audit Event",
+  "ordering_information": 60,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Readiness report generated from existing reports, stores, and validators.",
+  "resulting_state": {
+    "blocking_reason_count": 0,
+    "limitation_count": 9,
+    "passed": true,
+    "reports": [
+      "views/readiness_report.json",
+      "views/readiness_report.md"
+    ],
+    "status": "ready_with_limitations"
+  },
+  "status": "recorded",
+  "trigger": "readiness_reporter"
+}

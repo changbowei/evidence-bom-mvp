@@ -1,0 +1,26 @@
+{
+  "blocking_issues": [],
+  "evidence_eligible_count": 0,
+  "invalid_source_count": 0,
+  "limitations": [
+    "Registered web Sources are not Evidence.",
+    "URL and snippet metadata are not Evidence.",
+    "Step 29 does not fetch, cache, extract, or qualify web content."
+  ],
+  "next_recommended_step": "Codex Step 30 - Web Fetch Cache and Provenance Capture",
+  "passed": true,
+  "registered_web_source_count": 1,
+  "registered_web_sources": [
+    {
+      "cache_status": "cached",
+      "evidence_eligible": true,
+      "passed": true,
+      "qualification_status": "qualified_for_evidence_candidate_extraction",
+      "source_id": "source_web_device_001_manual",
+      "status": "candidate"
+    }
+  ],
+  "status": "passed",
+  "violations": [],
+  "warnings": []
+}

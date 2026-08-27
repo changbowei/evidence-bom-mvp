@@ -1,0 +1,3 @@
+The Web Demo Device includes a housing.
+The housing material is ABS.
+The source page states the housing is injection molded ABS.

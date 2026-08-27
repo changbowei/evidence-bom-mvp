@@ -1,0 +1,26 @@
+{
+  "audited_object": "web_source_registry_adapter_report",
+  "audited_object_type": "Web Source Registry Adapter Report",
+  "component": "web_source_registry_adapter",
+  "event": "web_source_registry_adapter_check_run",
+  "object_id": "audit_adapter_check_web_source_run_003458",
+  "object_type": "Audit Event",
+  "ordering_information": 3458,
+  "prior_state": {
+    "report": "not_written_in_this_run"
+  },
+  "reason": "Registered web Sources were validated without runtime web access.",
+  "resulting_state": {
+    "blocking_issue_count": 0,
+    "evidence_eligible_count": 0,
+    "passed": true,
+    "registered_web_source_count": 1,
+    "reports": [
+      "views/web_source_registry_adapter_report.json",
+      "views/web_source_registry_adapter_report.md"
+    ],
+    "status": "passed"
+  },
+  "status": "recorded",
+  "trigger": "web_source_registry_adapter"
+}

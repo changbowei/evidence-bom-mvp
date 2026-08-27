@@ -1,0 +1,14 @@
+{
+  "expected_check_count": 14,
+  "failure_count": 0,
+  "failures": [],
+  "fixture_id": "test_device_002_material_known",
+  "limitations": [
+    "Expected checks are partial fixture checks and do not require a complete gold BOM.",
+    "Reports summarize passed runs without listing every check line."
+  ],
+  "negative_check_count": 10,
+  "passed": true,
+  "status": "passed",
+  "warnings": []
+}

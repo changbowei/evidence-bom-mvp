@@ -1,0 +1,266 @@
+{
+  "audit_events": [
+    "audit_web_candidate_review_packet_web_device_001_000001_created_000462"
+  ],
+  "bom_integration_allowed": false,
+  "boundary_checks": {
+    "bom_boundary_preserved": true,
+    "candidate_only": true,
+    "conversion_deferred": true,
+    "process_boundary_preserved": true,
+    "review_required": true
+  },
+  "candidate_pairings": [
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_001",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The Web Demo Device includes a housing.",
+      "paired": true,
+      "proposed_claim_statement": "housing exists as a component.",
+      "proposed_claim_type": "item_existence",
+      "proposed_claim_value": true,
+      "proposed_target_field_or_relation": "item_existence",
+      "risk_flags": [],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 1,
+        "line_start": 1
+      }
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_002",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The housing material is ABS.",
+      "paired": true,
+      "proposed_claim_statement": "housing material is ABS.",
+      "proposed_claim_type": "material",
+      "proposed_claim_value": "ABS",
+      "proposed_target_field_or_relation": "material_name",
+      "risk_flags": [],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 2,
+        "line_start": 2
+      }
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_003",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The source page states the housing is injection molded ABS.",
+      "paired": true,
+      "proposed_claim_statement": "Source states source page states the housing is injection molded ABS.",
+      "proposed_claim_type": "source-explicit process-related",
+      "proposed_claim_value": "source page states the housing is injection molded ABS",
+      "proposed_target_field_or_relation": "source_explicit_process_related_information",
+      "risk_flags": [
+        "process_boundary"
+      ],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 3,
+        "line_start": 3
+      }
+    }
+  ],
+  "claim_candidate_packet_ids": [
+    "web_claim_candidate_packet_web_device_001_000001"
+  ],
+  "claim_candidates": [
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Claim Candidate",
+      "candidate_status": "candidate",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_001",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "evidence_candidate_refs": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_001"
+      ],
+      "excerpt_text": "The Web Demo Device includes a housing.",
+      "proposed_claim_statement": "housing exists as a component.",
+      "proposed_claim_type": "item_existence",
+      "proposed_claim_value": true,
+      "proposed_target_field_or_relation": "item_existence",
+      "proposed_target_object_hint": "housing",
+      "review_required": true,
+      "risk_flags": [],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 1,
+        "line_start": 1
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Claim Candidate",
+      "candidate_status": "candidate",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_002",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "evidence_candidate_refs": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_002"
+      ],
+      "excerpt_text": "The housing material is ABS.",
+      "proposed_claim_statement": "housing material is ABS.",
+      "proposed_claim_type": "material",
+      "proposed_claim_value": "ABS",
+      "proposed_target_field_or_relation": "material_name",
+      "proposed_target_object_hint": "housing",
+      "review_required": true,
+      "risk_flags": [],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 2,
+        "line_start": 2
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Claim Candidate",
+      "candidate_status": "candidate",
+      "claim_candidate_id": "web_claim_candidate_packet_web_device_001_000001_candidate_003",
+      "claim_candidate_packet_id": "web_claim_candidate_packet_web_device_001_000001",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "evidence_candidate_refs": [
+        "web_evidence_candidate_packet_web_device_001_000001_candidate_003"
+      ],
+      "excerpt_text": "The source page states the housing is injection molded ABS.",
+      "proposed_claim_statement": "Source states source page states the housing is injection molded ABS.",
+      "proposed_claim_type": "source-explicit process-related",
+      "proposed_claim_value": "source page states the housing is injection molded ABS",
+      "proposed_target_field_or_relation": "source_explicit_process_related_information",
+      "proposed_target_object_hint": "source page states the housing",
+      "review_required": true,
+      "risk_flags": [
+        "process_boundary"
+      ],
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 3,
+        "line_start": 3
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    }
+  ],
+  "conversion_allowed": false,
+  "conversion_blocked_until_review": true,
+  "conversion_plan": {
+    "claim_object_creation_deferred": true,
+    "evidence_object_creation_deferred": true,
+    "future_actions": [
+      "create_evidence_object_after_review",
+      "create_claim_object_after_review",
+      "validate_evidence_before_write",
+      "validate_claim_before_write",
+      "structured_review_decision_required"
+    ],
+    "no_bom_integration_performed": true,
+    "no_conversion_performed": true,
+    "process_boundary_note": "no process selection; any future conversion remains a normal Claim only",
+    "structured_review_decision_required": true
+  },
+  "evidence_candidate_packet_ids": [
+    "web_evidence_candidate_packet_web_device_001_000001"
+  ],
+  "evidence_candidates": [
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_001",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The Web Demo Device includes a housing.",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 1,
+        "line_start": 1
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_002",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The housing material is ABS.",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 2,
+        "line_start": 2
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    },
+    {
+      "cache_artifact_id": "web_cache_artifact_source_web_device_001_manual_000001",
+      "candidate_object_type": "Evidence Candidate",
+      "candidate_status": "candidate",
+      "conversion_required": true,
+      "evidence_candidate_id": "web_evidence_candidate_packet_web_device_001_000001_candidate_003",
+      "evidence_candidate_packet_id": "web_evidence_candidate_packet_web_device_001_000001",
+      "excerpt_text": "The source page states the housing is injection molded ABS.",
+      "review_required": true,
+      "source_id": "source_web_device_001_manual",
+      "source_location": {
+        "content_path": "sources/web_cache/web_cache_artifact_source_web_device_001_manual_000001.txt",
+        "content_sha256": "790eb26f498b0cef3ade2dd0f6747d0a22729c432068bd8ff2c1a5d01a67ac59",
+        "line_end": 3,
+        "line_start": 3
+      },
+      "source_url": "https://example.com/web-demo-device-manual"
+    }
+  ],
+  "notes": "Structured review packet for web candidates. This packet plans review and conversion only; it does not convert candidates.",
+  "object_id": "web_candidate_review_packet_web_device_001_000001",
+  "object_type": "Review Packet",
+  "proposed_review_actions": [
+    "accept_candidate_for_future_conversion",
+    "reject_candidate",
+    "request_more_source_context",
+    "defer_candidate",
+    "mark_process_boundary_risk"
+  ],
+  "review_type": "web_candidate_conversion_review",
+  "reviewer_decision_required": true,
+  "risk_flags": [
+    "process_boundary"
+  ],
+  "status": "pending_review"
+}

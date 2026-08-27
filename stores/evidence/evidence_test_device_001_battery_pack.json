@@ -1,0 +1,16 @@
+{
+  "applicability_context": "unknown",
+  "content": "The test device includes a battery pack.",
+  "directness": "direct",
+  "evidence_identity": "evidence_test_device_001_battery_pack",
+  "extracted_artifact_id": "artifact_source_test_device_001_manual_000001",
+  "modality": "text",
+  "object_id": "evidence_test_device_001_battery_pack",
+  "object_type": "Evidence",
+  "quality": "clear",
+  "source_id": "source_test_device_001_manual",
+  "source_location": "manual_excerpt.txt lines 1-1",
+  "source_reference": "sources/source_test_device_001_manual.txt",
+  "status": "candidate",
+  "supported_claims": []
+}

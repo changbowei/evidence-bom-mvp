@@ -1,0 +1,44 @@
+{
+  "audited_object": "claim_web_device_001_housing_exists",
+  "audited_object_type": "Claim",
+  "component": "web_candidate_review_applier",
+  "event": "web_claim_candidate_converted_to_claim",
+  "object_id": "audit_claim_web_device_001_housing_exists_converted_000467",
+  "object_type": "Audit Event",
+  "ordering_information": 467,
+  "prior_state": {
+    "object_id": "claim_web_device_001_housing_exists",
+    "status": "not_created"
+  },
+  "reason": "Accepted web Claim Candidate was converted after structured review without BOM integration.",
+  "resulting_state": {
+    "applicability": "unknown",
+    "atomicity_status": "atomic_candidate",
+    "claim_identity": "claim_web_device_001_housing_exists",
+    "claim_statement": "housing exists as a component.",
+    "claim_type": "item_existence",
+    "claim_value": true,
+    "confidence": null,
+    "conflict_participation": [],
+    "conversion_method": "structured_review_candidate_conversion",
+    "conversion_source": "web_claim_candidate_packet_web_device_001_000001_candidate_001",
+    "evidence_candidate_refs": [
+      "web_evidence_candidate_packet_web_device_001_000001_candidate_001"
+    ],
+    "inference_justification": null,
+    "object_id": "claim_web_device_001_housing_exists",
+    "object_type": "Claim",
+    "related_bom_items": [],
+    "review_decision_id": "web_candidate_review_decision_web_device_001_000001",
+    "risk_flags": [],
+    "status": "candidate",
+    "supporting_evidence": [
+      "evidence_web_device_001_housing_exists"
+    ],
+    "target_alignment": "target_aligned",
+    "target_field_or_relation": "item_existence",
+    "target_object": "housing"
+  },
+  "status": "recorded",
+  "trigger": "web_candidate_review_applier"
+}

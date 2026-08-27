@@ -1,0 +1,24 @@
+{
+  "audited_object": "test_device_002_material_known_end_to_end",
+  "audited_object_type": "End-to-End Fixture Run",
+  "component": "run_test_device_002_material_known",
+  "event": "test_device_002_material_known_run",
+  "object_id": "audit_test_device_002_material_known_run_000208",
+  "object_type": "Audit Event",
+  "ordering_information": 208,
+  "prior_state": {
+    "fixture_run": "not_recorded"
+  },
+  "reason": "Controlled material-known fixture sequence executed.",
+  "resulting_state": {
+    "bom_item_id": "item_test_device_002_housing",
+    "expected_checks_passed": true,
+    "fixture_id": "test_device_002_material_known",
+    "material_claim_id": "claim_test_device_002_housing_material_abs",
+    "material_evidence_id": "evidence_test_device_002_housing_material_abs",
+    "material_status": "material_known",
+    "source_id": "source_test_device_002_manual"
+  },
+  "status": "recorded",
+  "trigger": "run_test_device_002_material_known"
+}

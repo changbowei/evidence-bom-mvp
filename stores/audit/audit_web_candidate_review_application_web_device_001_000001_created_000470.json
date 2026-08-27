@@ -1,0 +1,50 @@
+{
+  "audited_object": "web_candidate_review_application_web_device_001_000001",
+  "audited_object_type": "Review Application",
+  "component": "web_candidate_review_applier",
+  "event": "web_candidate_review_application_created",
+  "object_id": "audit_web_candidate_review_application_web_device_001_000001_created_000470",
+  "object_type": "Audit Event",
+  "ordering_information": 470,
+  "prior_state": {
+    "object_id": "web_candidate_review_application_web_device_001_000001",
+    "status": "not_created"
+  },
+  "reason": "Structured web candidate Review Decision was applied without BOM integration.",
+  "resulting_state": {
+    "audit_events": [
+      "audit_web_candidate_review_application_web_device_001_000001_created_000470"
+    ],
+    "blocking_issues": [],
+    "bom_integration_performed": false,
+    "boundary_checks": {
+      "bom_integration_blocked": true,
+      "candidate_conversion_only": true,
+      "claim_qualification_blocked": true,
+      "process_boundary_preserved": true
+    },
+    "claim_qualification_performed": false,
+    "conflict_resolution_performed": false,
+    "converted_claim_objects": [
+      "claim_web_device_001_housing_exists",
+      "claim_web_device_001_housing_material_abs",
+      "claim_web_device_001_source_explicit_process_related"
+    ],
+    "converted_evidence_objects": [
+      "evidence_web_device_001_housing_exists",
+      "evidence_web_device_001_housing_material_abs",
+      "evidence_web_device_001_housing_process_wording"
+    ],
+    "deferred_candidates": [],
+    "object_id": "web_candidate_review_application_web_device_001_000001",
+    "object_type": "Review Application",
+    "rejected_candidates": [],
+    "review_decision_id": "web_candidate_review_decision_web_device_001_000001",
+    "review_packet_id": "web_candidate_review_packet_web_device_001_000001",
+    "status": "applied",
+    "unknown_closure_performed": false,
+    "warnings": []
+  },
+  "status": "recorded",
+  "trigger": "web_candidate_review_applier"
+}
